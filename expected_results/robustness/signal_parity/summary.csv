@@ -1,0 +1,5 @@
+dataset,mode,P,R,F1,actions,restraint,n
+mooc,combined,0.307,0.2857,0.2901,7.0,0.7333,15
+mooc,stats_only,0.3108,0.3048,0.3036,7.0,0.6333,15
+yoochoose,combined,0.1124,0.1429,0.1237,8.4,0.8667,15
+yoochoose,stats_only,0.2668,0.3429,0.2963,9.2,0.9667,15

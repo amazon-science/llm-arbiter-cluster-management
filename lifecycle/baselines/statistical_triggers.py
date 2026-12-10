@@ -62,7 +62,8 @@ def run(sessions: pd.DataFrame, features: np.ndarray, kmeans_model,
                         if registry.clusters[cid_a].status == "active" and \
                            registry.clusters[cid_b].status == "active":
                             registry.merge_clusters(cid_a, cid_b, w_features, assignments, w)
-                            break  # Only one merge per window to avoid cascading
+                            break  # stop scanning partners for cluster i (the outer loop goes on,
+                                   # so more than one merge can happen in a window)
 
         # --- RETIRE trigger: no members for N windows ---
         for cid, info in list(registry.active_clusters.items()):

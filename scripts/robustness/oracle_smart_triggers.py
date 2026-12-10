@@ -93,9 +93,10 @@ SPLIT_GUARD_MIN_MEMBERS = 6        # line 199
 #   prefilter_z        (line 78) pre-filter cohesion-Z gate
 #   prefilter_trend    (lines 78-80) # of consecutive worsening windows for the pre-filter (2-window rule)
 #   action_cap         (line 174) max actions executed per window
-#   --- CREATE / orphan detection (added so the upper bound is TRUE & generous: the News GT is
-#       entirely CREATE events, so leaving these fixed would trivially pin News at F1=0. The prior
-#       oracle STAT-trigger experiment likewise tuned its orphan gate. All still classical thresholds.)
+#   --- CREATE / orphan detection (added so the upper bound is TRUE & generous: every dataset's GT
+#       includes a CREATE event, and leaving the orphan gate fixed would keep it out of reach. The
+#       prior oracle STAT-trigger experiment likewise tuned its orphan gate. All still classical
+#       thresholds.)
 #   orphan_dist_mult      (line 100) orphan iff nearest-centroid dist > avg_dist * this
 #   orphan_min_count      (line 104) min orphans to consider a CREATE
 #   orphan_pct            (line 112) orphan-percentage gate for CREATE significance
@@ -484,7 +485,7 @@ def _random_start(rng: random.Random) -> dict:
     return {k: rng.choice(v) for k, v in KNOB_GRID.items()}
 
 
-N_WORKERS = min(36, mp.cpu_count() - 4)
+N_WORKERS = max(1, min(36, mp.cpu_count() - 4))
 
 
 def main():

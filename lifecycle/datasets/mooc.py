@@ -99,7 +99,7 @@ def assign_temporal_windows(sessions: pd.DataFrame, num_windows: int = NUM_WINDO
 
 def generate_embeddings(sessions: pd.DataFrame, model_name: str = EMBEDDING_MODEL) -> np.ndarray:
     """Generate sentence embeddings for journey strings."""
-    model = SentenceTransformer(model_name)
+    model = SentenceTransformer(model_name, revision=cf.embedding_revision(model_name))
     logger.info(f"Generating embeddings | model={model_name} | sessions={len(sessions):,}")
     embeddings = model.encode(sessions["journey_string"].tolist(), show_progress_bar=True, batch_size=256)
     logger.info(f"Embeddings generated | shape={embeddings.shape}")

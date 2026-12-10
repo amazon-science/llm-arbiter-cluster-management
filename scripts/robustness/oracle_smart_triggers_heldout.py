@@ -87,7 +87,7 @@ RESTART_RNG_SEED = 20260818
 N_PASSES = 3
 N_RESTARTS = 2
 
-N_WORKERS = min(36, mp.cpu_count() - 4)
+N_WORKERS = max(1, min(36, mp.cpu_count() - 4))
 
 # ---------------------------------------------------------------------------
 # Per-dataset state (forked into Pool workers) + global per-(param_key, seed) result cache.

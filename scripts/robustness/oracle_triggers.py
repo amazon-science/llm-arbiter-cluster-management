@@ -236,7 +236,7 @@ def _worker(combo: dict) -> dict:
     return {**combo, **_run_combo_over_seeds(_SEED_DATA, combo)}
 
 
-N_WORKERS = min(32, mp.cpu_count() - 2)
+N_WORKERS = max(1, min(32, mp.cpu_count() - 2))
 
 
 def main():

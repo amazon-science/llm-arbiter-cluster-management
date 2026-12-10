@@ -146,7 +146,7 @@ def run_injection(seed: int, data_processed: Path, config: DriftConfig | None = 
 
             # Progressive absorption: ca members move toward cb centroid, stronger each window
             progress = min(1.0, (w - start_w + 1) / 3)
-            strength = 0.4 + 0.5 * progress  # 0.4 -> 0.9
+            strength = 0.4 + 0.5 * progress  # ~0.567 in the first window (progress 1/3) -> 0.9
 
             mask_a = window_mask & (assignments == ca)
             if mask_a.sum() > 0:

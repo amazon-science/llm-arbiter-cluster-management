@@ -16,7 +16,8 @@ from .. import config as cf
 
 
 def label_richness(labels: list[str], model_name: str = cf.EMBEDDING_MODEL) -> float:
-    emb = SentenceTransformer(model_name).encode(list(labels), normalize_embeddings=True)
+    emb = SentenceTransformer(model_name, revision=cf.embedding_revision(model_name)).encode(
+        list(labels), normalize_embeddings=True)
     sim = cosine_similarity(emb)
     off_diag = sim[np.triu_indices(len(labels), k=1)]
     return float(1.0 - off_diag.mean())

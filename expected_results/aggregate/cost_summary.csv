@@ -1,7 +1,7 @@
 dataset,method,n_seeds,mean_llm_calls,mean_llm_input_tokens,total_llm_input_tokens,mean_llm_output_tokens,total_llm_output_tokens
-mooc,llm_combined,15,10.0,0.0,0.0,0.0,0.0
-mooc,llm_semantics_only,15,10.0,0.0,0.0,0.0,0.0
-mooc,llm_stats_only,15,10.0,0.0,0.0,0.0,0.0
+mooc,llm_combined,15,10.0,,,,
+mooc,llm_semantics_only,15,10.0,,,,
+mooc,llm_stats_only,15,10.0,,,,
 news,llm_combined,15,10.0,,,,
 news,llm_semantics_only,15,10.0,,,,
 news,llm_stats_only,15,10.0,,,,

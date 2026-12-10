@@ -1,0 +1,4 @@
+dataset,heldout_mean_f1,heldout_std_f1,heldout_mean_precision,heldout_mean_recall,heldout_mean_actions,llm_f1,llm_variant,overfit_oracle_f1,untuned_smart_f1,heldout_vs_llm_margin,heldout_vs_overfit_oracle_margin,heldout_vs_untuned_smart_margin,verdict_vs_llm
+mooc,0.381,0.0582,0.3652,0.4095,8.2,0.348,stats_only,0.406,0.272,0.033,-0.025,0.109,BEATS
+news,0.0,0.0,0.0,0.0,0.0,0.228,combined,0.0,0.0,-0.228,0.0,0.0,below
+yoochoose,0.3555,0.0924,0.2854,0.4762,11.53,0.336,stats_only,0.401,0.223,0.0195,-0.0455,0.1325,BEATS

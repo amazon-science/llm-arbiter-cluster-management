@@ -89,7 +89,7 @@ def assign_temporal_windows(df: pd.DataFrame, num_windows: int = NUM_WINDOWS) ->
 
 def embed_texts(texts: list[str], model_name: str = EMBEDDING_MODEL) -> np.ndarray:
     """MiniLM embeddings, L2-normalized (so cohesion/similarity math is well-scaled)."""
-    model = SentenceTransformer(model_name)
+    model = SentenceTransformer(model_name, revision=cf.embedding_revision(model_name))
     logger.info(f"Embedding {len(texts):,} article texts | model={model_name}")
     emb = model.encode(texts, show_progress_bar=True, batch_size=256, normalize_embeddings=True)
     return emb.astype(np.float32)
@@ -97,8 +97,9 @@ def embed_texts(texts: list[str], model_name: str = EMBEDDING_MODEL) -> np.ndarr
 
 def build_initial_model(df: pd.DataFrame, embeddings: np.ndarray, config: NewsDriftConfig,
                         split_halves: dict | None = None) -> tuple[KMeans, dict, dict, dict]:
-    """Build a category-anchored KMeans: centroids = per-(grouped)-category mean embedding on
-    the earliest window. Returns (kmeans, cluster_labels{idx:name}, category_to_cluster{cat:idx}).
+    """Build a category-anchored KMeans: centroids = per-(grouped)-category mean embedding over
+    ALL rows of `df` (every window, not only the earliest), except split parents, which are
+    anchored on sub-half A. Returns (kmeans, cluster_labels{idx:name}, category_to_cluster{cat:idx}).
 
     Split-parent sub-categories are grouped under one initial centroid so the parent starts as a
     single cluster and can be split back into its two real sub-topics later.

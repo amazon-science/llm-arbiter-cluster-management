@@ -1,0 +1,4 @@
+dataset,best_split_z,best_merge_sim,best_orphan_frac,best_retire_empty,oracle_mean_f1,oracle_std_f1,oracle_mean_precision,oracle_mean_recall,oracle_mean_actions,llm_f1,llm_variant,current_best_baseline_f1,current_best_baseline_name,oracle_vs_llm_margin,oracle_vs_current_baseline_margin,verdict_vs_llm
+mooc,3.0,0.85,0.1,1,0.1328,0.0021,0.0865,0.2857,23.13,0.348,stats_only,0.272,smart_triggers,-0.2152,-0.1392,below
+news,2.5,0.92,0.05,2,0.0872,0.0379,0.057,0.1905,23.47,0.228,combined,0.116,monic,-0.1408,-0.0288,below
+yoochoose,3.0,0.85,0.05,2,0.1047,0.0197,0.0652,0.2667,28.73,0.336,stats_only,0.223,smart_triggers,-0.2313,-0.1183,below

@@ -13,6 +13,14 @@ paper) and the per-seed agreement. Expectations:
     these by the mean and its 95% CI (status WITHIN_CI when |mean diff| <= the paper's CI
     half-width, else DIFFERS) and by whether the paper's conclusions hold (see README).
 
+It then compares, when you have produced them, the aggregate tables from steps 04/05 and the
+robustness summaries with expected_results/aggregate/ and expected_results/robustness/. For each
+table it matches rows on the key columns and reports the largest absolute difference in the value
+columns (status EXACT when every expected row is present and within 1e-9, else DIFFERS). The
+offline robustness studies (oracle triggers, same-feature arbiter) make no LLM calls and use fixed
+seeds. The aggregate tables, the label ablation and signal parity depend on the LLM runs, so judge
+those by direction, not exact values. These table checks never change the exit code.
+
   python scripts/07_compare_to_paper.py
 """
 import argparse
@@ -68,6 +76,60 @@ def compare(ds):
     return rows
 
 
+# (name, your file under RESULTS_ROOT, expected file under EXPECTED_DIR, key cols, value cols, kind)
+TABLES = [
+    ("significance", "analysis/significance.csv", "aggregate/significance.csv",
+     ["dataset", "best_llm_method", "baseline_method"],
+     ["mean_f1_llm", "mean_f1_baseline", "mean_delta_f1", "wilcoxon_p_llm_gt_baseline"], "LLM"),
+    ("per_action", "analysis/per_action_summary.csv", "aggregate/per_action_summary.csv",
+     ["dataset", "method", "action"], ["tp", "fp", "fn", "f1"], "LLM + baselines"),
+    ("cost", "analysis/cost_summary.csv", "aggregate/cost_summary.csv",
+     ["dataset", "method"], ["mean_llm_calls"], "LLM"),
+    ("window_tolerance", "analysis/window_tolerance_sensitivity.csv",
+     "aggregate/window_tolerance_sensitivity.csv",
+     ["dataset", "tol"], ["best_llm_f1", "best_baseline_f1", "llm_minus_baseline"], "LLM"),
+    ("label_ablation", "robustness/ablation_labels/summary.csv",
+     "robustness/ablation_labels/summary.csv",
+     ["dataset", "mode", "perturbation"], ["f1_mean"], "LLM"),
+    ("signal_parity", "robustness/signal_parity/summary.csv", "robustness/signal_parity/summary.csv",
+     ["dataset", "mode"], ["F1", "actions", "restraint"], "LLM"),
+    ("oracle_triggers", "robustness/oracle_triggers/oracle_triggers_best.csv",
+     "robustness/oracle_triggers/oracle_triggers_best.csv", ["dataset"], ["oracle_mean_f1"], "offline"),
+    ("oracle_smart_triggers", "robustness/oracle_smart_triggers/oracle_smart_best.csv",
+     "robustness/oracle_smart_triggers/oracle_smart_best.csv", ["dataset"], ["oracle_mean_f1"], "offline"),
+    ("oracle_smart_heldout", "robustness/oracle_smart_triggers_heldout/oracle_smart_heldout_summary.csv",
+     "robustness/oracle_smart_triggers_heldout/oracle_smart_heldout_summary.csv",
+     ["dataset"], ["heldout_mean_f1"], "offline"),
+    ("same_feature", "robustness/same_feature/same_feature_f1.csv",
+     "robustness/same_feature/same_feature_f1.csv", ["dataset", "protocol"], ["f1_mean"], "offline"),
+]
+
+
+def compare_tables():
+    rows = []
+    for name, mine_rel, paper_rel, keys, vals, kind in TABLES:
+        mine_p, paper_p = io.results_dir() / mine_rel, cf.EXPECTED_DIR / paper_rel
+        if not mine_p.exists() or not paper_p.exists():
+            continue
+        mine, paper = pd.read_csv(mine_p), pd.read_csv(paper_p)
+        for k in keys:   # compare keys as text (e.g. tol 2 vs 2.0, dataset case as written)
+            mine[k], paper[k] = mine[k].astype(str), paper[k].astype(str)
+        m = paper[keys + vals].merge(mine[keys + vals], on=keys, how="left",
+                                     suffixes=("_paper", "_yours"), indicator=True)
+        matched = m[m["_merge"] == "both"]
+        diffs = [(matched[f"{v}_yours"].astype(float) - matched[f"{v}_paper"].astype(float)).abs()
+                 .fillna(0.0).max() if len(matched) else 0.0 for v in vals]
+        max_diff = float(max(diffs)) if diffs else 0.0
+        # Blank cells must be blank on both sides (e.g. tokens not recorded, reference rows).
+        nan_mismatch = any((matched[f"{v}_yours"].isna() != matched[f"{v}_paper"].isna()).any()
+                           for v in vals)
+        exact = len(matched) == len(paper) and max_diff <= 1e-9 and not nan_mismatch
+        rows.append({"table": name, "kind": kind, "rows_expected": len(paper),
+                     "rows_matched": len(matched), "max_abs_diff": round(max_diff, 6),
+                     "status": "EXACT" if exact else "DIFFERS"})
+    return rows
+
+
 if __name__ == "__main__":
     ap = _bootstrap.add_root_args(argparse.ArgumentParser(description=__doc__,
                                   formatter_class=argparse.RawDescriptionHelpFormatter))
@@ -86,4 +148,14 @@ if __name__ == "__main__":
         print(f"\n{len(bad)} deterministic baseline(s) do NOT match the paper exactly: "
               f"{list(zip(bad['dataset'], bad['method']))}. Check data checksums "
               f"(scripts/00_download_data.py --verify-only) and library versions (requirements.txt).")
+
+    trows = compare_tables()
+    if trows:
+        tdf = pd.DataFrame(trows)
+        tdf.to_csv(out / "comparison_tables_to_paper.csv", index=False)
+        print("\nAggregate and robustness tables (LLM-dependent tables: judge by direction):")
+        print(tdf.to_string(index=False))
+        print(f"wrote {out / 'comparison_tables_to_paper.csv'}")
+
+    if len(bad):
         raise SystemExit(1)

@@ -18,15 +18,23 @@ the whole cluster population (health statistics, labels and representative membe
 per cluster, whether to SPLIT, MERGE, RETIRE, CREATE or take NO_ACTION. The decisions are then
 executed deterministically, so cluster identities stay stable between changes.
 
-This repository holds the code, prompts, frozen inputs and instructions to reproduce every
-public-dataset result in the paper:
-the main results table, the focal significance tests, the per-action breakdowns, the richness
-spectrum, the supplementary figures and window-tolerance analysis, and the robustness studies
-(label-causality ablation, same-numeric-feature learned arbiter, oracle-tuned trigger upper bounds).
+This repository holds the code, prompts, frozen inputs and instructions behind the public-dataset
+results in the paper: the main results table, the focal significance tests, the per-action
+breakdowns, the richness spectrum, the supplementary figures and window-tolerance analysis, and the
+robustness studies (label-causality ablation, same-numeric-feature learned arbiter, oracle-tuned
+trigger upper bounds, signal parity). Data preparation, drift injection and the five baselines
+reproduce exactly with no LLM calls. Every result that involves the LLM arbiter requires your own
+LLM runs (about 1,350 calls for the main grid, about 1,200 for the label ablation and about 600
+for signal parity). A hosted model can change individual decisions, so those results are compared
+by mean and confidence interval, not exactly (see [below](#what-to-expect-from-the-llm-runs)). The
+paper's per-seed metrics, aggregate tables and robustness summaries are in `expected_results/`,
+and `scripts/07_compare_to_paper.py` compares your results against them.
 
 The three datasets are public: **MOOC** (SNAP), **News-Category** (Misra 2022) and **YooChoose**
-(RecSys 2015). No raw data is redistributed here; `scripts/00_download_data.py` fetches it and
-verifies checksums.
+(RecSys 2015). No raw data is redistributed here. `scripts/00_download_data.py` downloads MOOC
+and News. For YooChoose you obtain the original `yoochoose-data.7z` from the RecSys Challenge 2015
+release (or a mirror) and pass it with `--yoochoose-archive`. The script then verifies the MD5
+checksums of all three.
 
 > Running this with an AI coding agent? Point it at [`AGENT_RUNBOOK.md`](AGENT_RUNBOOK.md). It is
 > a step-by-step procedure with explicit checks and stop conditions.
@@ -47,7 +55,7 @@ structure:
 | `smart_triggers` | baseline | hand-tuned (on MOOC) multi-signal triggers, not re-tuned per dataset |
 | `monic_refit` | baseline | MONIC-style refit-and-track (survival threshold calibrated per dataset) |
 | `llm_stats_only` | LLM arbiter | the report shows statistical health signals only |
-| `llm_semantics_only` | LLM arbiter | the report shows labels + representative member texts only |
+| `llm_semantics_only` | LLM arbiter | the report shows cluster labels (and, on News only, representative member texts), member counts and the residual section, but no per-cluster health statistics |
 | `llm_combined` | LLM arbiter | both channels |
 
 The LLM arbiter (Claude Opus 4.8, no sampling parameters, one call per window after a two-window
@@ -73,10 +81,12 @@ lifecycle/                  the library
   baselines/                no_evolution, full_retrain, statistical_triggers, smart_triggers, monic_refit
   datasets/                 mooc / yoochoose / news preparation, vector + news drift injection,
                             frozen initial model, label richness
-prompts/                    the three arbiter prompt templates (identical to the paper appendix)
+prompts/                    the three arbiter prompt templates exactly as the runs used them
+                            (the paper appendix shows a condensed version)
 frozen/                     paper inputs that are not exactly re-derivable (see below) + raw-data MD5s
 docs/                       scorer spec, report schema, experiment configuration
-expected_results/           the paper's per-seed metrics and aggregate tables, for comparison
+expected_results/           the paper's per-seed metrics, aggregate tables and robustness
+                            summaries, for comparison
 scripts/                    00..07 pipeline steps, robustness/, utilities
 tests/                      scorer unit tests
 ```
@@ -107,6 +117,9 @@ Data and results default to `./data` and `./results`. Override them with `--data
 `--results-root` on any script, or with the `LIFECYCLE_DATA_ROOT` / `LIFECYCLE_RESULTS_ROOT`
 environment variables.
 
+Step 01 uses the sentence encoder `all-MiniLM-L6-v2` at a pinned revision (`lifecycle/config.py`).
+The first run downloads it from the Hugging Face Hub, so step 01 needs network access once.
+
 Robustness studies (supplement), each after the main experiment:
 
 ```bash
@@ -115,7 +128,11 @@ python scripts/robustness/oracle_smart_triggers.py         # offline, parallel
 python scripts/robustness/oracle_smart_triggers_heldout.py # offline, parallel
 python scripts/robustness/same_feature_arbiter.py          # offline
 python scripts/robustness/label_ablation.py                # LLM: 120 runs, ~1,200 calls
+python scripts/robustness/signal_parity.py                 # LLM: 60 runs, ~600 calls
 ```
+
+The paper's values for these studies are in `expected_results/robustness/`. Re-run
+`07_compare_to_paper.py` afterwards to compare them.
 
 ## Frozen inputs
 
@@ -192,6 +209,26 @@ Paper means (F1, 15 seeds), from `expected_results/`:
   This package records tokens whenever the backend returns them.
 * **Anthropic API backend.** Provided for convenience. The paper's runs used the same model via
   Amazon Bedrock, and parity between the two endpoints has not been measured.
+
+The paper's wording differs from the code on four details. The code is kept exactly as it
+produced the paper, so these items describe what ran:
+
+* **Semantic channel.** The paper describes the semantic channel as labels plus representative
+  member texts. Only News has member texts (the article text). MOOC and YooChoose sessions have
+  none, so there the semantic channel is the cluster labels alone. Semantics-only mode also still
+  shows each cluster's member count and the residual section (count, share and spread of the
+  sessions no cluster fits well). It hides the per-cluster health statistics and the population
+  spread line. See `docs/report_schema.md`.
+* **Smart-Triggers SPLIT rule.** The paper lists a k=2 split ratio below 0.80 as part of the
+  SPLIT rule. The code does not apply that test: SPLIT fires on cohesion Z ≥ 2.0 with a worsening
+  3-window trend, and the only ratio check is the execution guard, which blocks a split whose k=2
+  ratio exceeds 0.85. See `docs/experiment_config.md`.
+* **Prompt text.** The appendix prompt is a condensed rendering. `prompts/` holds the exact
+  templates the arbiter sent.
+* **News initial model.** The paper says the base clustering is fit once at window 0. For News,
+  where the clusters are the news categories, each initial centroid is the mean embedding of its
+  category over all windows. The two split parents are anchored on one of their frozen sub-halves
+  instead. MOOC and YooChoose are fit on window 0 as described.
 
 ## Citation
 

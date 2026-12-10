@@ -78,6 +78,8 @@ def paired_significance(ds, df, rng):
     base = [m for m in BASELINES_STRUCTURAL if m in mean_f1.index]
     if not llm or not base:
         return []
+    # The paper's focal test is best LLM mode vs best baseline (by mean F1). On the paper's runs the
+    # best LLM mode is also the richness-policy mode on every dataset (see policy_summary.md).
     best_llm = max(llm, key=lambda m: mean_f1[m])
     best_base = max(base, key=lambda m: mean_f1[m])
     piv = df.pivot_table(index="seed", columns="method", values="f1", aggfunc="mean")
@@ -133,7 +135,9 @@ def cost_summary(ds, df):
     for m, g in df[df["method"].isin(METHODS_LLM)].groupby("method"):
         d = {"dataset": ds, "method": m, "n_seeds": len(g), "mean_llm_calls": float(g["llm_calls"].mean())}
         for col in ("llm_input_tokens", "llm_output_tokens"):
-            if col in g.columns:
+            # Only report tokens the backend actually returned. A column of zeros/NaNs means
+            # usage was not captured, so the cells stay blank rather than read as a measured 0.
+            if col in g.columns and g[col].fillna(0).sum() > 0:
                 d[f"mean_{col}"] = float(g[col].fillna(0).mean())
                 d[f"total_{col}"] = int(g[col].fillna(0).sum())
         rows.append(d)

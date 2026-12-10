@@ -13,7 +13,7 @@ The words MUST, MUST NOT, SHOULD and MAY are used as in RFC 2119.
 - You MUST NOT change seeds, thresholds, model ids or prompts to make numbers match.
 - You MUST get the operator's approval before the first LLM step (step 6). It costs real money
   (about 1,350 calls to Claude Opus 4.8 for the main grid, about 1,200 more for the label
-  ablation).
+  ablation and about 600 for signal parity).
 - You SHOULD run long steps in the background, logging to a file, and check the log rather than
   holding a terminal open. Every LLM step is resumable: re-running the same command skips work
   that already finished.
@@ -163,15 +163,19 @@ python scripts/robustness/same_feature_arbiter.py
 The two oracle-smart scripts begin with a parity assertion against your step-5 `smart_triggers`
 logs and abort if the replica diverges. That is a correctness guard. Report it; do not bypass it.
 
-LLM (needs approval, about 1,200 calls):
+LLM (needs approval; about 1,200 and 600 calls):
 
 ```bash
 python scripts/robustness/label_ablation.py
+python scripts/robustness/signal_parity.py
 ```
 
-Expected values are in the paper's supplement tables (label ablation, same-numeric-feature
-arbiter, trigger upper bounds). The shuffle condition uses a different, stable random seed than
-the original, so compare it by direction, not by exact number.
+Expected values are in `expected_results/robustness/` (the paper's supplement tables: label
+ablation, same-numeric-feature arbiter, trigger upper bounds, signal parity). Re-run
+`python scripts/07_compare_to_paper.py`. Its second table compares each study you have run. The
+offline studies SHOULD be `EXACT`. The LLM studies depend on the hosted model, so compare them by
+direction. The label-ablation shuffle also uses a different, stable random seed than the
+original.
 
 ## Final report to the operator
 

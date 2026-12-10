@@ -1,0 +1,4 @@
+dataset,best_split_z,best_split_trend,best_split_guard_ratio,best_merge_sim,best_merge_shrinking,best_member_floor,best_retire_consecutive,best_sibling_sim,best_prefilter_z,best_prefilter_trend,best_action_cap,best_orphan_dist_mult,best_orphan_min_count,best_orphan_pct,best_orphan_cohesion_ratio,oracle_mean_f1,oracle_std_f1,oracle_mean_precision,oracle_mean_recall,oracle_mean_actions,llm_f1,llm_variant,untuned_smart_f1,oracle_stat_f1,oracle_vs_llm_margin,oracle_vs_untuned_smart_margin,oracle_vs_oracle_stat_margin,verdict_vs_llm
+mooc,2.0,2,0.7,0.95,True,5,1,0.92,2.1,2,3,2.0,5,4.0,2.0,0.4055,0.0761,0.363,0.4762,9.4,0.348,stats_only,0.272,0.133,0.0575,0.1335,0.2725,BEATS
+news,2.0,3,0.85,0.92,True,5,2,0.88,1.8,2,3,2.0,5,8.0,1.5,0.0,0.0,0.0,0.0,0.0,0.228,combined,0.0,0.087,-0.228,0.0,-0.087,below
+yoochoose,1.0,3,0.7,0.95,False,3,1,0.88,1.8,1,3,2.5,5,4.0,3.0,0.4007,0.0338,0.3225,0.5333,11.6,0.336,stats_only,0.223,0.105,0.0647,0.1777,0.2957,BEATS

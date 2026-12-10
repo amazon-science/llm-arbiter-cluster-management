@@ -26,6 +26,15 @@ DATASETS = ("mooc", "news", "yoochoose")
 SEEDS = [42, 123, 456, 789, 1024, 2048, 3000, 4096, 5555, 7777, 8191, 9001, 11111, 13337, 24601]
 NUM_WINDOWS = 12
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
+# Pinned Hugging Face revision of sentence-transformers/all-MiniLM-L6-v2 (the revision current when
+# the paper's runs were made; it has the same weight, tokenizer and config files as c9745ed1). The
+# first run downloads it, so step 01 needs network access once.
+EMBEDDING_MODEL_REVISION = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+
+
+def embedding_revision(model_name: str) -> str | None:
+    """The pinned revision for the default encoder; None (latest) for any other model name."""
+    return EMBEDDING_MODEL_REVISION if model_name == EMBEDDING_MODEL else None
 
 BASELINE_METHODS = ["no_evolution", "full_retrain", "statistical_triggers", "smart_triggers",
                     "monic_refit"]
@@ -68,7 +77,10 @@ MONIC_TAU = {"news": 0.80, "mooc": 0.86, "yoochoose": 0.97}
 
 # ── Per-dataset facts used by the channel policy and the figures ─────────────────────────────
 # Label richness = 1 - mean pairwise cosine of the initial cluster-label embeddings (MiniLM).
-# Recomputed by `scripts/01_prepare_data.py`; these are the values reported in the paper.
+# These are the values the paper reports and the channel policy uses; they are fixed here, not
+# read back from step 01. `scripts/01_prepare_data.py` recomputes and logs richness for comparison:
+# YooChoose and MOOC reproduce, News recomputes to 0.681 (0.695 was measured on an earlier draft of
+# the News label set; the policy picks the same mode either way, see README).
 RICHNESS = {"yoochoose": 0.17, "mooc": 0.50, "news": 0.695}
 RICHNESS_TAU = 0.6                # policy: stats_only if richness <= tau, else combined
 

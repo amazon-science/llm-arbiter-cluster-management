@@ -4,9 +4,14 @@ in place and without thresholds, whether each cluster needs SPLIT / MERGE / RETI
 NO_ACTION. Approved actions are then executed deterministically on the ClusterRegistry.
 
 Variants controlled by `mode` (they differ ONLY in which signal channel the report shows):
-- "combined":       statistical health signals + semantic context (labels, member texts)
-- "stats_only":     statistical signals only
-- "semantics_only": labels + representative member texts only
+- "combined":       statistical health signals + semantic context (labels; member texts where the
+                    dataset has them)
+- "stats_only":     statistical signals only (no labels, no member texts)
+- "semantics_only": labels (+ member texts where the dataset has them). It still sees each
+                    cluster's member count and the residual section (count, share, spread ratio);
+                    only the per-cluster health statistics are hidden.
+Member texts exist only on News (config.MEMBER_TEXT_COLUMN); on MOOC and YooChoose the semantic
+channel is the cluster labels alone.
 """
 
 import json
@@ -141,7 +146,8 @@ def _build_cluster_report(registry: ClusterRegistry, features: np.ndarray,
 
     Mode controls the CHANNEL, with structural parity so ablations differ only by channel:
       - stats_only:     numeric signals only (no labels, no member texts)
-      - semantics_only: labels + representative member texts only (no numeric health signals)
+      - semantics_only: labels + member texts (when given). Per-cluster health statistics are
+                        hidden, but member counts and the residual section are still shown.
       - combined:       both
     `member_texts`: per-window sequence aligned to `features` rows; used only when the mode
     includes the semantic channel.

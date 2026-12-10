@@ -60,8 +60,8 @@ arbiter sees and how an approved action is executed, not which action is chosen:
 - **Statistical Triggers:** split Z-score threshold 2.0; merge cosine-similarity
   threshold 0.92; CREATE orphan-fraction 0.10.
 - **Smart Triggers (tuned):** SPLIT when the cohesion Z-score is at least 2.0 and the
-  3-window trend is worsening and the k=2 split-improvement ratio is below 0.80; a
-  hard split guard blocks a SPLIT when the k=2 ratio exceeds 0.85; at most 3 actions
+  3-window trend is worsening (the k=2 split-improvement ratio is not part of this
+  rule); a hard split guard blocks a SPLIT when the k=2 ratio exceeds 0.85; at most 3 actions
   per window. These thresholds are calibrated on MOOC and deliberately not re-tuned
   per dataset, to test transfer.
 - **MONIC (refit-and-track steelman):** re-clusters each window and aligns to the

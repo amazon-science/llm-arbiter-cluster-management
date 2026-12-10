@@ -18,7 +18,8 @@ Transition rules (from the bipartite centroid match between previous persistent 
 newly-fit clusters N, with a match floor τ):
   - one P → one N              : survival        (NO_ACTION; carry the id)
   - one P → two+ N (both > τ)  : SPLIT P         (one child keeps P's id, others get new ids)
-  - two+ P → one N             : MERGE           (smaller P absorbed into the larger; record MERGE)
+  - two+ P → one N             : MERGE           (the first P in matching order survives; the
+                                                   others are absorbed and get a MERGE record)
   - N with no P match > τ      : CREATE          (emergence; new id)
   - P with no N match > τ      : RETIRE          (disappearance)
 
@@ -110,7 +111,8 @@ def run(sessions: pd.DataFrame, features: np.ndarray, kmeans_model,
         quality_records.append({"silhouette": float(sil), "dbi": float(dbi), "window": w,
                                 "n_sessions": len(w_features), "n_clusters": n_new})
 
-        # First processed window just establishes identity via alignment (no transitions recorded).
+        # Align this window's refit to the previous persistent clusters. Transitions are recorded
+        # from the first processed window on (window 0 is aligned to the initial model).
         P = np.array([prev_centroids[i] for i in prev_ids])
         sim = cosine_similarity(new_centroids, P)  # (n_new, n_prev)
 
@@ -165,7 +167,7 @@ def run(sessions: pd.DataFrame, features: np.ndarray, kmeans_model,
                 new_to_prev.setdefault(js[0], []).append(pid)
         for j, pids in new_to_prev.items():
             if len(pids) >= 2:
-                # Keep the previous id with the largest prior presence as survivor.
+                # Survivor = the first previous id in matching order (no size test).
                 survivor = pids[0]
                 new_persistent[j] = survivor
                 for pid in pids[1:]:

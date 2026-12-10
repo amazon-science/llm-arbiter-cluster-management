@@ -1,0 +1,13 @@
+dataset,mode,perturbation,f1_mean,f1_ci,precision,recall,actions,restraint
+news,combined,real_labels(reference),0.2277,,,,,
+news,combined,shuffle,0.0657,0.0712,0.1111,0.0476,0.87,1.0
+news,combined,generic,0.0,0.0,0.0,0.0,0.13,1.0
+news,semantics_only,real_labels(reference),0.1553,,,,,
+news,semantics_only,shuffle,0.0905,0.0447,0.114,0.0762,4.2,0.8571
+news,semantics_only,generic,0.0,0.0,0.0,0.0,0.0,1.0
+yoochoose,combined,real_labels(reference),0.1759,,,,,
+yoochoose,combined,shuffle,0.1973,0.0446,0.1668,0.2476,9.8,0.9333
+yoochoose,combined,generic,0.2487,0.0312,0.2042,0.3238,11.0,0.9
+yoochoose,semantics_only,real_labels(reference),0.0827,,,,,
+yoochoose,semantics_only,shuffle,0.0817,0.0037,0.0575,0.1429,17.67,0.0333
+yoochoose,semantics_only,generic,0.3933,0.0278,0.3775,0.419,8.07,1.0

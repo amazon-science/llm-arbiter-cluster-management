@@ -28,7 +28,7 @@ population, not an absolute threshold:
 - Residual group internal spread, and its ratio to the average within-cluster
   spread (a lower ratio means the residuals form one tight group rather than
   scattered noise).
-- Representative residual session texts.
+- Representative residual session texts (News only).
 
 ## 4. Per active cluster
 
@@ -42,15 +42,21 @@ For every active cluster, in the same fixed order:
 - Split-improvement ratio: the mean cohesion of a k=2 sub-clustering divided by the
   parent cohesion (a lower value indicates more internal sub-structure).
 - Distance-to-centroid, mean and standard deviation.
-- Representative member session texts.
+- Representative member session texts (News only).
 
 ## Channel variants
 
-- **stats-only**: the numeric fields only (sections 1, 2, 3-counts, and the numeric
+- **stats-only**: the numeric fields only (sections 1, 2, 3 without texts, and the numeric
   per-cluster fields). No labels or member texts.
-- **semantics-only**: the labels and representative member texts only (per-cluster
-  label and member texts, and residual texts). No health numbers.
+- **semantics-only**: sections 1 and 3, and per cluster its label and members this window,
+  plus member and residual texts where the dataset has them. Section 2 and the per-cluster
+  health statistics (cohesion history, Z-score, nearest cluster, split ratio,
+  distance-to-centroid) are not shown.
 - **combined**: both the numeric and the semantic fields.
+
+Member and residual texts are available only on News, where each session is an article
+headline. On MOOC and YooChoose the semantic channel is the cluster labels alone, so the
+"Representative ... texts" lines are absent there in every mode.
 
 The channel used on a dataset is fixed a priori by the richness policy (see
 `experiment_config.md`); there is no per-dataset tuning of the report or the prompt.

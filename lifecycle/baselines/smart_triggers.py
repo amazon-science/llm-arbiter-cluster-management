@@ -12,7 +12,8 @@ NOT transfer — F1 0.27 on MOOC → 0.00 on News), NOT as "the LLM's marginal v
 ablation role, if wanted, needs a rebuilt no-LLM baseline matching the current arbiter scaffold.
 
 Rules (hand-tuned):
-- SPLIT: Z >= 2.0 AND worsening 3-window trend AND split improvement ratio < 0.80
+- SPLIT: Z >= 2.0 AND worsening 3-window trend (the k=2 split ratio is NOT part of this rule;
+  it is checked only by the execution guard below)
 - MERGE: live centroid similarity > 0.92 AND one cluster shrinking (member_count declining)
 - RETIRE: member_count < 5 for 2+ consecutive windows AND no high-similarity sibling (< 0.88)
 - CREATE: orphan % > 8% AND orphan cohesion ratio < 1.5
@@ -159,7 +160,8 @@ def run(sessions: pd.DataFrame, features: np.ndarray, kmeans_model,
                         })
                         continue
 
-            # SPLIT: Z >= 2.0 + 3-window worsening + ratio < 0.80
+            # SPLIT: Z >= 2.0 + 3-window worsening (no k=2 ratio test here; the hard split guard
+            # at execution blocks the SPLIT if the k=2 ratio exceeds 0.85)
             if info.cohesion_z_score >= 2.0 and len(info.cohesion_history) >= 4:
                 h = info.cohesion_history
                 if h[-1] > h[-2] and h[-2] > h[-3] and h[-3] > h[-4]:
