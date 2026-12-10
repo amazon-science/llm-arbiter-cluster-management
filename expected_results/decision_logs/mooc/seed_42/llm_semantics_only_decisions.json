@@ -1,0 +1,90 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 0,
+    "reasoning": "Label 'Progressing through structured learning modules with repetitive practice' is essentially identical to cluster 0. It is the smallest cluster (41) and shrinking into the same behavior; merge into cluster 0.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 1,
+    "reasoning": "Browsing with frequent check-ins and returns is behaviorally almost identical to Cluster 1's exploration-with-backtracking (returns/backtracking overlap). Cluster 2 is small (123) relative to Cluster 1 (385) and describes the same browse-and-return intent.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 7,
+    "reasoning": "'Exploring content with repetitive engagement patterns' is a near-verbatim subset of Cluster 7 ('Exploring content with repeated engagement and navigation patterns'). Cluster 5 is small (112) and shrinking into the much larger Cluster 7 (613), describing the same exploration intent without a distinguishing dimension.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "148 residual sessions (4.1%) form a relatively tight group (spread ratio 2.35, lower than scattered noise would give) poorly explained by any current cluster, suggesting one consistent new behavior not covered by existing progression/exploration/practice labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 4,
+    "reasoning": "Label 'Progressing through structured learning content with repetitive practice' is essentially identical to Cluster 4 'Progressing through structured learning content with repeated practice'. Cluster 0 (224) is smaller than Cluster 4 (403), so it is the shrinking twin and should merge into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 6,
+    "reasoning": "Only 10 members and shrinking; 'Repeating core activities with moderate session engagement' is essentially the focused repeated-practice behavior already captured by Cluster 6. It is collapsing into that sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 7,
+    "reasoning": "Cluster 1 ('Exploring content with repetitive engagement and backtracking patterns') and Cluster 7 ('Exploring content with repeated engagement and navigation patterns') now describe essentially the same explore-and-repeat-navigation behavior. Cluster 1 is the smaller of the two overlapping explorers, so it should merge into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizable (190, 6%) and relatively tight (spread ratio 1.48, lower than scattered noise), suggesting one consistent behavior poorly explained by any current cluster rather than random noise \u2014 candidate for a new cluster.",
+    "create_pop_frac": 0.33192389006342493
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residual group is large (346 sessions, 14.3%) and relatively tight (spread ratio 1.17), indicating one coherent cluster of poorly-explained sessions rather than scattered noise \u2014 a candidate new behavior no current cluster represents.",
+    "create_pop_frac": 0.8512396694214877
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 3.6%) and notably tight (spread ratio 0.86 vs cluster avg), indicating one cohesive new behavior not captured by existing clusters rather than scattered noise.",
+    "create_pop_frac": 0.6043689320388349
+  },
+  {
+    "window": 11,
+    "action": "RETIRE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Zero members this window; the behavior this cluster captured is no longer occurring.",
+    "create_pop_frac": null
+  }
+]

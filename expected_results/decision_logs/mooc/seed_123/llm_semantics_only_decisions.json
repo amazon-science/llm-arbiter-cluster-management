@@ -1,0 +1,66 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 0,
+    "reasoning": "Small (41) and shrinking; label 'structured learning modules with repetitive practice' is essentially identical to Cluster 0's behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 1,
+    "reasoning": "'Exploring content with repetitive engagement patterns' is the generic subset of Cluster 1's exploring/backtracking behavior; smaller and folding into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 4,
+    "reasoning": "Cluster 0 'Progressing through structured learning content with repetitive practice' is essentially identical to Cluster 4 'Progressing through structured learning content with repeated practice'. Cluster 0 (192) is the smaller/shrinking one relative to Cluster 4 (423), so it should merge into 4.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Down to a single member; the 'repeating core activities with moderate engagement' behavior has effectively disappeared this window and is not sustaining a cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 7,
+    "reasoning": "Cluster 1's identity (exploring content with repetitive engagement and backtracking/navigation) is essentially identical to Cluster 7 (exploring content with repeated engagement and navigation). Cluster 1 is the smaller of the two (353 vs 536), so it is the shrinking candidate to merge into the larger, near-identical sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 7,
+    "reasoning": "Small cluster (71) whose 'browsing with frequent check-ins and returns' identity substantially overlaps Cluster 7's 'exploring content with repeated engagement and navigation.' It is the shrinking sibling describing essentially the same browse-and-return behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Residuals are large (10.8% of window) and form one tight group (spread ratio 0.96, tighter than average cluster), indicating a single coherent behavior poorly explained by any of the four learning/practice/browsing clusters rather than scattered noise.",
+    "create_pop_frac": 0.6768558951965066
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual sessions (139, 5.2%) form a relatively tight group (spread ratio 2.62, well above scattered noise), suggesting one consistent behavior not covered by the five learning/practice/browsing clusters.",
+    "create_pop_frac": 0.7985074626865671
+  }
+]

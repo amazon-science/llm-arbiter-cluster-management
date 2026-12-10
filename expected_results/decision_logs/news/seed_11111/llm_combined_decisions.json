@@ -1,0 +1,26 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "PARENTING is one of the smallest clusters (208) and has extremely high similarity (0.803) to PARENTS (C12), which is much larger (310). Texts overlap heavily on parenting/kids behavior \u2014 they represent essentially the same behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "WORLDPOST is the smallest cluster (181) and has 0.758 similarity to the larger THE WORLDPOST (C9, 269). Both cover identical international-news behavior; merge the shrinking one into its sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Smallest cluster (77), and its representative texts are dominated by marriage/love/relationship content rather than divorce \u2014 overlapping strongly with WEDDINGS (similarity 0.626, highest pairwise). Behavior has effectively converged with sibling C14.",
+    "create_pop_frac": null
+  }
+]

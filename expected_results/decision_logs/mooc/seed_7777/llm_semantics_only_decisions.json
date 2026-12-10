@@ -1,0 +1,98 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 0,
+    "reasoning": "Label 'Progressing through structured learning modules with repetitive practice' is essentially identical to Cluster 0/4. At only 41 members it is the smallest of the trio and shrinking into them.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 7,
+    "reasoning": "'Exploring content with repetitive engagement patterns' is essentially a subset of Cluster 7's 'Exploring content with repeated engagement and navigation patterns'. Cluster 5 is small (112) and shrinking into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 4,
+    "reasoning": "Label is nearly identical to Cluster 4 ('structured learning content with repetitive/repeated practice'). Cluster 0 is the smaller of the pair and describes the same behavior, so fold it into Cluster 4.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "135 residual sessions form a relatively tight group (spread ratio 1.97, closer to one group than scattered noise) poorly explained by any current centroid, suggesting one consistent new behavior not covered by existing exploration/browsing/practice labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Only 6 members remain \u2014 the 'repeating core activities with moderate engagement' behavior has largely disappeared this window, its members effectively absorbed elsewhere (notably the similar Cluster 6 practice behavior).",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 7,
+    "reasoning": "Its identity 'exploring content with repetitive engagement and backtracking' is essentially identical to Cluster 7 'exploring content with repeated engagement and navigation patterns'. Cluster 1 (355) is smaller than the dominant Cluster 7 (1140), suggesting it is shrinking into that sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 7,
+    "reasoning": "Small (72) and its 'browsing with frequent check-ins and returns' behavior is essentially the same exploration-with-repeated-engagement/navigation story as the much larger Cluster 7; it appears to be shrinking into that sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizable (214, 7.9%) and unusually tight (spread ratio 0.86 vs cluster avg), indicating one coherent new behavior not covered by existing labels rather than scattered noise.",
+    "create_pop_frac": 0.5049261083743842
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residuals form a relatively tight group (347 sessions, 11.4%; spread ratio 1.28) poorly explained by any current cluster, suggesting one consistent new behavior not covered by existing labels.",
+    "create_pop_frac": 0.6768558951965066
+  },
+  {
+    "window": 9,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window; the behavior it captured is no longer occurring.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "274 residual sessions (10%) are poorly explained by any current cluster and form a relatively cohesive group (spread ratio 2.22, well below pure-noise scatter), suggesting an emerging behavior none of the existing labels cover.",
+    "create_pop_frac": 0.8228155339805825
+  },
+  {
+    "window": 11,
+    "action": "RETIRE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Zero members this window \u2014 the behavior it captured is no longer occurring.",
+    "create_pop_frac": null
+  }
+]

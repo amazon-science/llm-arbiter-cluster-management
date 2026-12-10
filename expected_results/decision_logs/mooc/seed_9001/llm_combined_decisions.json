@@ -1,0 +1,18 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window and history shows dwindling. Its nearest sibling C6 is growing strongly (782, cohesion rising), suggesting members did not cleanly migrate to one tight sibling but the behavior itself has ceased in this window. With no members and no coherent single migration target beyond generic similarity, retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Dramatic, sharp cohesion break (0.326->0.769) with extreme Z=11.45 (far above all others), very high centroid std=0.775, and the lowest split improvement ratio here (0.443) indicating strong sub-structure. The label 'Browsing content then engaging with learning activities' plausibly conflates two intents (browsing vs. engaging). Large sizeable cluster (526). Both channels align on genuine internal splitting.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "C9 THE WORLDPOST is highly similar (0.766) to C11 WORLDPOST \u2014 near-duplicate labels covering the same international news behavior (Syria, Turkey, terror, refugees). These two clusters represent essentially the same behavior and should merge. C9 is the larger; naming C11 as merge partner per higher-similarity sibling relationship.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "PARENTING has very high similarity (0.785) to sibling C12 PARENTS, the highest cross-cluster similarity in this window, and it is the smaller/shrinking of the pair (220 members). Texts (kids, moms, parenting advice) are essentially the same behavior as PARENTS. They represent one behavior split across two clusters.",
+    "create_pop_frac": null
+  }
+]

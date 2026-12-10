@@ -99,8 +99,19 @@ mismatching rows. To run the three datasets in parallel, start one process per d
 
 ## Step 6: LLM arbiter (costs money; get approval first)
 
-Ask the operator for (a) approval for about 1,350 Claude Opus 4.8 calls, and (b) which backend
-to use:
+If the operator does not approve LLM calls, or asks to check the paper's own decisions, use the
+shipped decision logs instead (no LLM calls, ~1 min) and go to step 7:
+
+```bash
+python scripts/load_paper_decision_logs.py --dataset all
+```
+
+Check: the last line is `installed and verified 135 of 135 paper decision logs`. Any other line
+means a log did not re-score to the paper's metrics against your ground truth. Stop and report it.
+With these logs, every row in step 7 SHOULD be `EXACT`.
+
+Otherwise, ask the operator for (a) approval for about 1,350 Claude Opus 4.8 calls, and (b) which
+backend to use:
 
 - Amazon Bedrock (the paper's configuration): the operator provides AWS credentials with access to
   `us.anthropic.claude-opus-4-8` in `us-east-1`, for example `export AWS_PROFILE=...`.

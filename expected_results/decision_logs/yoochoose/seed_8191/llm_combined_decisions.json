@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 2,
+    "reasoning": "Tiny (9) and shrinking, cohesion exploded 0.416->1.091 (dispersing badly), split ratio 0.287 but only 9 members. Highly similar (0.964) to sibling C2 with same 'repeated comparisons' behavior; members dispersing toward a specific similar sibling. Merge into C2.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 5%) and notably tight (internal spread 0.391 vs 0.519 avg, ratio 0.75) \u2014 indicating one coherent group far from every centroid rather than scattered noise, suggesting a new emerging behavior not covered by existing clusters.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from ~0.25 to 1.654 (Z=67.78, far beyond any sibling), distance-to-centroid std 1.340 shows members scattered widely, and split improvement ratio 0.192 is by far the lowest \u2014 strong sub-structure. Nearest sibling similarity dropped to 0.474. This is a clear, dramatic, single-cluster structural break: two intents conflated.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window with cohesion 0.000; the behavior it represented is no longer occurring and members have not visibly migrated to a single sibling. Empty placeholder cluster should be retired.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residual sessions are sizeable (403, 11.5% of window) and form one tight group (internal spread 0.264 vs avg 0.480, ratio 0.55) far from every centroid \u2014 a coherent emerging behavior not captured by existing clusters.",
+    "create_pop_frac": 0.017142857142857144
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Cohesion degrading sharply and persistently over 5 windows (0.215\u21920.286\u21920.344\u21920.447\u21920.569), Z=3.19, and split improvement ratio very low (0.287) indicating strong sub-structure. Sustained monotonic degradation plus clear sub-grouping suggests two intents now conflated within this 'repeated item comparisons' cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Zero members this window, cohesion history flatlined at 0.569 (stale). Very high similarity to empty siblings C13/C12 but those are also empty \u2014 no live sibling absorbing members. Behavior has stopped; retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Zero members, cohesion 0.000, empty placeholder. No live behavior. Retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Zero members, cohesion 0.000, empty placeholder with no active population. Retire.",
+    "create_pop_frac": null
+  }
+]

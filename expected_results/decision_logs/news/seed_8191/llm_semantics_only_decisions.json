@@ -1,0 +1,66 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "WORLDPOST describes the same international-affairs behavior as cluster 9 THE WORLDPOST; nearly identical intent, candidate to consolidate.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Smallest cluster (64); members now discuss marriage, relationships, breadwinning, sex in marriage\u2014drifting into WEDDINGS/relationship territory rather than divorce specifically. Shrinking and overlapping with WEDDINGS.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS members (teaching kids, moms, baby names, attachment parenting) tell the same behavioral story as Cluster 10 PARENTING; it is a smaller duplicate and should merge into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual texts are numerous (235) but tell varied stories (love/ego, music documentary, gut bacteria, child jockeys, sugar, New Zealand); spread ratio 1.08 is only mildly tight and topics are unrelated lifestyle/human-interest pieces not covered by existing labels \u2014 borderline, but the recurring lifestyle/relationships/health-curiosity theme suggests an emerging general-interest behavior worth capturing.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual texts are a mix of unrelated topics (Rio games, Iran payment, dog foot soaks, epidurals, Hep C, garbage disposal) with high internal spread and no single coherent new story \u2014 actually argues against creation, but residual ratio is elevated. However texts do not tell ONE story, so no CREATE warranted.",
+    "create_pop_frac": 0.06745362563237774
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual texts are a coherent cluster of practical how-to/informational content (exercise instructions, choosing hospitals, Lyme disease, soft shell crabs) mixed with general news; the tight residual ratio and instructional 'explainer' theme suggest an emerging how-to/explainer behavior not covered by existing labels.",
+    "create_pop_frac": 0.08605851979345955
+  },
+  {
+    "window": 10,
+    "action": "MERGE",
+    "target_cluster": 14,
+    "merge_with": 5,
+    "reasoning": "Small shrinking cluster whose members are celebrity marriages, romance, and relationship content that largely overlap with STYLE & BEAUTY/ENTERTAINMENT celebrity coverage; weddings behavior is fading and diffusing into celebrity content.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent group of history/archival and general-interest feature stories (Cultural Revolution coverage, NIH study, VA loans, Washington's Constitution, tanning review, NCAA prediction) that read like historical/informational feature pieces not captured by any current cluster.",
+    "create_pop_frac": 0.10221465076660988
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Only 9 members and shrinking; cohesion distance exploded (0.416->0.930->1.091) with huge std (0.867), meaning members are dispersing widely, not migrating to one sibling. Low split ratio is an artifact of tiny scattered membership. The behavior is dissolving/dispersing rather than concentrating into a sibling, indicating the behavior is ceasing.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Largest cluster (1093 members) with cohesion degrading persistently across all 5 windows (0.123\u21920.232), Z=5.41, and low split improvement ratio (0.505) indicating genuine sub-structure. The sustained rise in distance-to-centroid combined with clear separability suggests two intents ('quick browsing with comparison' vs 'revisits') are now conflated. Sustained trend plus structural evidence justifies split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a sizeable (100, 5%) and notably tight group (spread 0.391, ratio 0.77 vs cluster avg), suggesting one coherent behavior poorly explained by any current centroid rather than scattered noise. Warrants creating a new cluster.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window and only a brief two-window history; the behavior it captured is no longer occurring and members did not migrate to one specific sibling. Empty placeholder cluster should be retired.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded to 1.642 (Z=59.54, far beyond every peer and its own 0.24-0.30 baseline) with the lowest split improvement ratio here (0.214), meaning sub-clusters are dramatically tighter than the parent. Large membership (177) and low similarity to any neighbor (0.692) \u2014 this is a clear, strong sub-structure signal indicating two conflated behaviors, not a transient blip.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window, generic placeholder label, cohesion 0.000. The behavior it held has dwindled to nothing with no coherent identity; retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Auto-named 'Cluster_12' with 447 members, tight stable cohesion (~0.397, std 0.015), but very LOW similarity to its nearest cluster (0.309) \u2014 it sits far from all existing centroids while being internally tight. This matches the residual signal (400 tight residuals, ratio 0.57). It represents a coherent behavior not captured by existing labeled clusters; formalize as new behavior.",
+    "create_pop_frac": 0.017142857142857144
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Zero members and cohesion history is a single 0.000 entry \u2014 no substantive population or history. Its near-identical sibling C1 also empty, so this is not a migration into one sibling but a defunct/empty placeholder cluster; retire it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "RETIRE",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Zero members this window. Cohesion history froze (0.568 repeated) indicating no fresh data updating it. Its behavior \u2014 'focused browsing with repeated item consideration' \u2014 is well-covered by siblings C5 (same label) and others, but with 0 members it has dwindled to nothing. Behavior no longer occurring in this cluster.",
+    "create_pop_frac": null
+  }
+]

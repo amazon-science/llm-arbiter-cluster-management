@@ -1,0 +1,58 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 0,
+    "reasoning": "Smallest cluster (41), label 'structured learning modules with repetitive practice' is essentially identical to cluster 0's structured-learning-content behavior. Shrinking into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 1,
+    "reasoning": "Smaller cluster (125) 'exploring content with repetitive engagement patterns' is a subset of cluster 1's exploration-with-backtracking/engagement behavior; shrinking into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 4,
+    "reasoning": "Label 'Progressing through structured learning content with repetitive practice' is essentially identical to Cluster 4 'Progressing through structured learning content with repeated practice'. Cluster 0 (199) is the smaller/shrinking one, so it should merge into the larger Cluster 4 (423).",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Repeating core activities with moderate engagement has collapsed to a single member; the behavior has essentially stopped appearing and overlaps with Cluster 6's focused-practice intent.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 7,
+    "reasoning": "Cluster 1 ('Exploring content with repetitive engagement and backtracking patterns') describes essentially the same exploration-with-repeated-engagement/navigation behavior as Cluster 7. Cluster 1 (351) is the smaller of the two and reads as a near-duplicate intent, so it should fold into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 7,
+    "reasoning": "Small cluster (71) whose 'browsing content with frequent check-ins and returns' behavior is essentially the same repeated-engagement-and-navigation story as Cluster 7, into which it appears to be shrinking.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Residual group is large (328, 13.6%) and internally tighter than average clusters (spread ratio 0.94), indicating one cohesive behavior poorly explained by all four existing labels rather than scattered noise \u2014 a plausible emerging behavior warranting a new cluster.",
+    "create_pop_frac": 0.8512396694214877
+  }
+]

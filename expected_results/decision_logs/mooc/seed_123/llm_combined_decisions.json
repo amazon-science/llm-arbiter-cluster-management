@@ -1,0 +1,26 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 4,
+    "reasoning": "Smallest cluster (41 members, near population min), declining cohesion (0.259->0.269->0.231), extreme negative Z (-6.48). Its nearest cluster C4 is a near-identical behavior ('structured learning modules with repetitive practice' vs 'structured learning content with repeated practice', similarity 0.958). Shrinking and dispersing into a highly-similar sibling. MERGE with C4.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window. Its behavior appears to have stopped. However nearest sibling C6 is highly similar (0.960) \u2014 but C6 is growing and members did not clearly migrate as a shrinking flow into one sibling; the population simply dwindled to zero. Membership gone entirely, so RETIRE the dormant cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from ~0.287 to 0.647 (Z=10.69, far above population), distance std is huge (0.690), and split improvement ratio is by far the lowest (0.502) indicating strong separable sub-structure. Combined signals show two distinct behaviors now conflated within a broad 'exploring/navigation' label. Warrants split.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Membership has dwindled to 0 this window with no indication of migration into one specific similar sibling (nearest C6 only 0.960, not exceptionally high). Empty and dispersed \u2014 retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 2,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from 0.395 to 1.803 (Z=19.57, far above all others), and split improvement ratio 0.215 is dramatically low, indicating strong internal sub-structure. Large sustained degradation consistent with two distinct sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion persistently degrading over 5 windows (0.368->0.576), highest mean distance and largest std (0.290) among peers, and split improvement ratio 0.706 indicates real sub-structure. Sustained degradation.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion climbing steadily to 0.446 with high Z (3.16) and lowest split improvement ratio (0.571) indicating strong two-group sub-structure. Sustained shift plus split evidence.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window with no single sibling absorbing them (nearest sim only 0.866); dispersal over windows warrants retirement.",
+    "create_pop_frac": null
+  }
+]

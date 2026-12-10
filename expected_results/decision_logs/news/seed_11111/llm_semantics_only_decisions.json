@@ -1,0 +1,66 @@
+[
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "WORLDPOST is behaviorally identical to Cluster 9 THE WORLDPOST\u2014both cover international news, and this cluster is smaller/shrinking into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "DIVORCE is smallest cluster (69) and its texts are now about marriage, dating, cohabitation, name changes, relationships \u2014 essentially the same relationship/marriage behavior as WEDDINGS. Shrinking into cluster 14.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residuals do not tell one coherent new story \u2014 writing advice, celebrity engagement, dental X-rays, domestic violence law, thigh workouts, tennis \u2014 these are scattered across existing themes rather than forming a single new behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS content (raising kids, gratitude, moms/dads) is essentially the same behavior as cluster 10 PARENTING; shrinking cluster should merge into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residuals form a moderately tight group (ratio 1.08) telling a coherent story of health/disease and public-safety/infectious-disease reporting (gonorrhea/syphilis, Heartland virus, tear gas at fan zone, hygiene laws) not cleanly captured by CRIME, WELLNESS, or WORLDPOST \u2014 candidate new behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 10,
+    "action": "SPLIT",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Members conflate distinct intents: international news (Abe, Sri Lanka drought, South China Sea), sports (Messi), and health/pets. No single coherent behavior; two or more intents present.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual texts around credit card surcharge/convenience/swipe fees form a coherent consumer-finance/payment-fees story not covered by business or any cluster; recurring merchant fee theme signals a new behavior.",
+    "create_pop_frac": 0.11925042589437819
+  },
+  {
+    "window": 11,
+    "action": "MERGE",
+    "target_cluster": 14,
+    "merge_with": 8,
+    "reasoning": "Shrunk to 39 members and now describes relationships, family, celebrity couples and personal romance content that overlaps entertainment/wellness, not weddings; members like Chip Gaines, Aniston birthday, romance tips fit ENTERTAINMENT more than a distinct weddings behavior.",
+    "create_pop_frac": null
+  }
+]

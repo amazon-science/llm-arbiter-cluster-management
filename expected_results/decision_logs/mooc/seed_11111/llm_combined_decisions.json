@@ -1,0 +1,50 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window after prior activity; the nearest sibling C6 rose to its largest size (782) and shows a coherent, closely-related label (sim 0.960). However members went to zero rather than clearly migrating as a tracked shrink \u2014 behavior has ceased for this cluster. Retire the emptied cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded steadily and persistently over all 5 windows (0.224\u21920.415), highest-but-one Z (2.79), and the lowest split improvement ratio in the population (0.606) indicating genuine sub-structure. Sustained divergence plus clear sub-grouping suggests two intents conflated within 'structured learning practice'.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (173 sessions, 5.5% of window) and relatively cohesive (spread ratio 1.83 \u2014 forms one tighter group rather than scattered noise), suggesting a coherent new behavior poorly explained by any current centroid. Warrants creating a new cluster.",
+    "create_pop_frac": 0.33192389006342493
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Empty cluster (0 members), zero cohesion, low similarity to nearest (0.784). The behavior it captured is no longer occurring \u2014 retire the dead placeholder cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded dramatically and persistently (0.214\u21920.688 over 5 windows, Z=5.27, the highest here), distance-to-centroid mean=0.688 with high std=0.744 indicating dispersed members, and the lowest split improvement ratio (0.477) signals real sub-structure. As the largest cluster (691), this sustained monotonic degradation plus clear sub-group evidence warrants a split \u2014 the 'structured learning' behavior appears to have fractured into distinct intents.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window, cohesion 0.000, generic unnamed placeholder label. The behavior it held has emptied out with no members to migrate. Dwindled to zero \u2014 retire.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST covers the same international news behavior as Cluster 11 (WORLDPOST) \u2014 migrants, Syria, Al Qaeda. It is smaller (218 vs 278) and collapsing into the sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS describes the same parenting/motherhood behavior as Cluster 10 (PARENTING) \u2014 lunchbox notes, pregnancy, raising kids. Smaller (246 vs 255) and duplicative.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual sessions (5.4%, tight-ish spread) include psychic/intuition, elopement stories, personal reflection essays that don't clearly fit wellness or weddings, but they are somewhat mixed. However several like 'Why I Eloped' and 'On You Being Psychic' hint at a coherent personal-essay/spirituality behavior not covered by existing labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent story of music/celebrity/pop-culture news and election/sports-result headlines (Daft Punk album, Brandy engagement, Iceland/Macron elections, Euro 2016) \u2014 a distinct short news-brief behavior not well captured by existing labels, with residual spread ratio near cluster average indicating a tight-ish emerging group.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual texts form a coherent cluster of hard international security/incident news (helicopter crash, drone seizure, plane intercept, meningitis investigation) not cleanly captured by existing labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent cluster of quirky human-interest/oddity news (auction costumes, giant diamond ring, roller coaster mishap, pet scooting, citrus gadgets) not covered by existing serious-topic clusters.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "SPLIT",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Members mix unrelated intents \u2014 world affairs (China, FIFA), lifestyle luxury, health, and kitchen tools \u2014 no single coherent behavior; it conflates multiple distinct topics.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "SPLIT",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Members span dating apps, Hong Kong politics, medical/health stories, and kitchen thermometers \u2014 no consistent single behavior; conflates separate intents.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 21,
+    "merge_with": null,
+    "reasoning": "Residual texts share a lifestyle/how-to/light-feature tone (hair care, natural products, street art, exercise form) not cleanly covered by existing clusters; forms a moderately tight group suggesting an emerging lifestyle-tips behavior.",
+    "create_pop_frac": 0.13798977853492334
+  }
+]

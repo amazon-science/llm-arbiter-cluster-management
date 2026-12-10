@@ -1,0 +1,58 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window with no recent decline into a single sibling implied by data. Its nearest neighbor C6 is stable/growing rather than absorbing a migration; the behavior appears to have stopped occurring. Retire as dwindled to zero.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 2,
+    "merge_with": null,
+    "reasoning": "Cohesion history explodes 0.389->1.843, Z=20.60 wildly out of population, huge distance std (0.636), and split improvement ratio 0.209 \u2014 by far the strongest sub-structure signal, indicating members separate into distinct sub-groups. Behavior 'browsing with check-ins/returns' plausibly fractured into distinct patterns. Clear, sustained structural break.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily and persistently (0.389->0.530->0.535->0.549->0.659, Z=2.28) with a very high distance std (0.428) indicating members separating into sub-groups. Split ratio 0.781 supports substructure. Sustained multi-window degradation, not a blip \u2014 two intents likely conflated.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Sharpest sustained cohesion rise in the population (0.275->0.581, Z=3.67) over multiple windows, and split improvement ratio 0.474 is the lowest here, strongly indicating two distinct sub-behaviors. Both channels agree \u2014 clear structural degradation.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Zero members this window after prior activity; behavior has dwindled to nothing. Members did not clearly migrate to one sibling (nearest C12 is a generic learning cluster), so retire rather than merge.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 1,
+    "reasoning": "Small (43) and among the smaller populations, very high similarity (0.965) to C1 which represents essentially the same exploring/engaging behavior. Members appear to overlap with the larger sibling; merge into C1.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 5,
+    "reasoning": "Very small (16 members) and stable-but-tiny, with very high similarity (0.951) to C5 'Exploring content with repetitive engagement patterns'. Its behavior is essentially a subset of a large sibling; merge into C5.",
+    "create_pop_frac": null
+  }
+]

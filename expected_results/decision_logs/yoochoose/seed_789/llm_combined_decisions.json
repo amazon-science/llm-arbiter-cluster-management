@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 2,
+    "reasoning": "Tiny cluster (9 members) with cohesion collapsing badly (0.416->0.930->1.091, mean dist 1.091, std 0.867 \u2014 members dispersing) and split ratio very low (0.287). It sits highly similar (0.964) to sibling C2 which shares near-identical behavior. Members no longer form a coherent group and its behavior duplicates C2; merge into C2.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily and persistently over the last 5 windows (0.123\u21920.232), a near-doubling that is a sustained trend not a blip, and its Z-score of 5.36 is extreme relative to the population. Crucially, split improvement ratio of 0.504 shows meaningful sub-structure, and its distance-to-centroid std (0.116) is high. As the largest cluster (1089 members) whose behavior overlaps heavily with sibling browsing clusters, this looks like two conflated intents. Evidence in both channels supports a split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Empty this window (0 members) with only a two-entry history and no migration into a single dominant sibling (nearest similarity only 0.861). The behavior it held is no longer occurring \u2014 retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from a stable ~0.20-0.26 baseline to 1.207 (Z=46.79), the most extreme in the population, with distance std (1.270) now exceeding the mean \u2014 clear bimodal dispersion. Split improvement ratio 0.262 is among the lowest, indicating two genuinely distinct sub-groups now conflated. Sustained, large, and structurally supported.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Cohesion leapt from stable ~0.24-0.30 to 1.134 (Z=37.93), second-most extreme, with distance std (1.211) exceeding mean \u2014 strong bimodal spread. Split improvement ratio 0.306 is among the lowest, confirming two distinct intents now merged. Clear structural break, mirrors C1.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "390 residual sessions (11.2% of window) sit far from every centroid and form one tight group (internal spread 0.262 vs 0.433 avg; ratio 0.60), indicating a coherent unrepresented behavior rather than scattered noise. Warrants a new cluster.",
+    "create_pop_frac": 0.005714285714285714
+  },
+  {
+    "window": 9,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 0,
+    "reasoning": "Down to a single member, nearest cluster C0 is highly similar (0.965) and shares essentially the same behavior. Members have migrated into C0 rather than dispersed; merge into C0.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Zero members this window, cohesion 0.000, nearest sibling only 0.893 similar (no clear migration target). Behavior has stopped and dispersed; retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 11,
+    "reasoning": "Perfectly identical cohesion profile to C11 (~0.396 flat) and similarity 1.000 \u2014 the two are effectively the same behavior. C12 is the smaller of the near-identical pair, so merge it into C11.",
+    "create_pop_frac": null
+  }
+]

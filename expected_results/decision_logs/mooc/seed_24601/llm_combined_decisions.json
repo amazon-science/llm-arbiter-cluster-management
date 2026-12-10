@@ -1,0 +1,50 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dropped to 0 this window. Its nearest sibling C6 (0.960) is growing, but the report shows dispersal to zero rather than clear migration evidence; the moderate-engagement behavior it captured has ceased to populate. Retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 1,
+    "reasoning": "Sharp cohesion spike (0.325->0.508), high Z (5.64), and near-identical to C1 (similarity 0.985) with essentially the same browse-then-engage/explore behavior. The two clusters now represent effectively one behavior; merge this into the larger sibling C1.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Highest cohesion Z here (8.28) with a sharp, out-of-pattern final-window jump (0.280->0.526), large std (0.578) indicating a bimodal distance distribution, and the lowest-tier split improvement ratio (0.619). The label itself conflates two things ('exploring' + 'backtracking patterns'). Strong internal-structure evidence that two intents are now being merged into one large cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 5,
+    "reasoning": "Smallest cluster (42, well below median 305) and highly similar (0.967) to C5 'Exploring content with repetitive engagement patterns'. High split ratio (0.950) means no internal substructure; it is a small tight group essentially identical to a large sibling. Merge into C5.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "MERGE",
+    "target_cluster": 4,
+    "merge_with": 0,
+    "reasoning": "Smallest cluster (194), label nearly identical to C0 ('structured learning content with repeated practice' vs 'repetitive practice'), similarity 0.933. Volatile cohesion history (0.556 spike then back to 0.386) suggests instability while a highly similar larger sibling exists \u2014 behaviors are effectively the same.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "MERGE",
+    "target_cluster": 7,
+    "merge_with": 1,
+    "reasoning": "Label essentially synonymous with C1 ('exploring content with repeated engagement and navigation' vs 'repetitive engagement and backtracking'), and the highest nearest-neighbor similarity in the window (0.966). C7 is the smaller of the pair (249 vs 390) with stable but not superior cohesion \u2014 the two capture the same exploration behavior.",
+    "create_pop_frac": null
+  }
+]

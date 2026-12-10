@@ -1,0 +1,74 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window. No single highly-similar sibling absorbing them (nearest C6 at 0.960 but membership dispersed to zero rather than clearly migrating), consistent with retirement of an emptied cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 1,
+    "reasoning": "High similarity (0.985) to sibling C1, cohesion degrading with high Z (5.64). Given mutual near-identical similarity with C1, members appear to be migrating toward the highly-similar sibling. Merge into C1.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded persistently over all 5 windows (0.214->0.593), a sustained ~3x rise in distance-to-centroid with high Z (4.02), large std (0.618), and low split ratio (0.550) indicating strong sub-structure. Real structural shift, not a blip.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Extreme cohesion Z (8.28), sharp sustained degradation ending in a near-doubling to 0.526, high std, and split ratio 0.619 signaling two sub-groups forming. Movement is large and consistent with a genuine split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Highest cohesion Z (1.88), lowest split improvement ratio (0.712), and by far the largest distance-to-centroid std (0.256) indicate a dispersed cluster with two distinct sub-groups. Cohesion degraded and sustained over last two windows (0.526, 0.529).",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 11,
+    "reasoning": "Nearest cluster C11 similarity is 1.000 (near-identical), cohesion identical, and this is the smaller of the twin pair (129 vs 181). Strong candidate to merge into C11.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (142 sessions, 5.9%) with a spread ratio of 1.80 indicating a reasonably coherent group poorly explained by all centroids \u2014 candidate new behavior.",
+    "create_pop_frac": 0.0027548209366391185
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion has risen steadily across all 5 windows (0.275->0.543), highest Z-score (3.66), and lowest split improvement ratio (0.512) indicating strong emerging sub-structure. Sustained, not a blip.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window; not migrating to one specific sibling. Empty cluster should be retired.",
+    "create_pop_frac": null
+  }
+]

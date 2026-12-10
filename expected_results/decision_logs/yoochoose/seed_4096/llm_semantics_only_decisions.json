@@ -1,0 +1,162 @@
+[
+  {
+    "window": 2,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Residuals form a relatively tight group (143 sessions, spread ratio 2.49) suggesting one consistent behavior not covered by existing comparison/consideration/exploration labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 7,
+    "reasoning": "Tiny (26) cluster whose label 'repetitive browsing with frequent item revisits and comparisons' is essentially identical to the larger Cluster 7; shrinking into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 9,
+    "reasoning": "Very small (23) cluster 'focused browsing with repeated item comparisons and revisits' duplicates the much larger Cluster 9's comparison behavior; shrinking into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 1,
+    "reasoning": "Small (71) cluster with label identical to Cluster 1 ('consideration patterns'); shrinking into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 9,
+    "reasoning": "Nearly empty (9) cluster with label identical to Cluster 9 and 4 ('repeated item comparisons'); clearly shrinking into the large sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group of 76 sessions (2.7%) forms one relatively tight cohort (spread ratio 3.46 driven by group size, but internally cohesive as a single mass rather than scattered noise) that no current browsing/comparison label explains, suggesting a distinct emerging behavior worth capturing.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 9,
+    "reasoning": "Label 'Focused browsing with repeated item consideration patterns' is semantically indistinct from cluster 9/4's 'repeated item comparisons'. It is small (204) relative to the large comparison clusters and describes the same intent; merge into the larger sibling 9.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 6,
+    "merge_with": 9,
+    "reasoning": "'Focused browsing with repeated item views and exploration' (215) is essentially the same focused-browsing-with-repeats behavior as the larger sibling 9, into which its members are dissolving; report merge on the smaller cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 7,
+    "merge_with": 9,
+    "reasoning": "'Repetitive browsing with frequent item re-visits and comparisons' (83, smallest of the browsing family) is behaviorally identical to cluster 9 and is small/shrinking; merge into the larger comparison sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 4,
+    "merge_with": 9,
+    "reasoning": "Identical label to Cluster 9 ('Focused browsing with repeated item comparisons') and smaller in membership; the shrinking twin should merge into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 0,
+    "reasoning": "Label 'Focused browsing with repeated item comparisons' is semantically nearly identical to cluster 0 'Quick browsing with item comparison and revisits' \u2014 both center on browsing with repeated item comparison. Flagging as candidate merge into cluster 0, though sizes are comparable and no texts confirm collapse.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residual group is sizable (102 sessions, 5.1%) and unusually tight (spread ratio 0.63 vs cluster average), indicating one consistent behavior poorly explained by any current cluster rather than scattered noise.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Residual sessions (7.9% of window, 208 sessions) form one tight group (spread ratio 0.66, well below avg cluster spread), indicating a coherent new behavior not covered by existing clusters rather than scattered noise.",
+    "create_pop_frac": 0.5038167938931297
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 14,
+    "merge_with": null,
+    "reasoning": "Residual group is substantial (320 sessions, 10.4%) and tight (spread ratio 0.48, far below avg cluster spread), indicating one coherent new behavior poorly explained by any existing cluster rather than scattered noise.",
+    "create_pop_frac": 0.6782608695652174
+  },
+  {
+    "window": 8,
+    "action": "RETIRE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Zero members this window \u2014 the behavior this cluster represented has stopped occurring, so it should be retired.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual group is large (464, 13.3% of window) and unusually tight (spread ratio 0.63 vs cluster average), indicating one coherent behavior rather than scattered noise. A concentrated, poorly-explained cluster of sessions signals an emerging behavior no current cluster covers.",
+    "create_pop_frac": 0.8514285714285714
+  },
+  {
+    "window": 9,
+    "action": "RETIRE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Zero members this window. The behavior this cluster captured is no longer occurring \u2014 its members have disappeared entirely.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a tight single group (spread ratio 0.37 vs avg 2.772), indicating one coherent behavior poorly explained by any existing cluster rather than scattered noise \u2014 a candidate new behavior.",
+    "create_pop_frac": 0.524
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 14,
+    "merge_with": null,
+    "reasoning": "Only 1 member remains this window \u2014 the behavior this cluster captured has effectively stopped appearing, consistent with a cluster whose members have disappeared.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "RETIRE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Zero members this window \u2014 the behavior this cluster captured is no longer occurring, indicating its members have disappeared.",
+    "create_pop_frac": null
+  }
+]

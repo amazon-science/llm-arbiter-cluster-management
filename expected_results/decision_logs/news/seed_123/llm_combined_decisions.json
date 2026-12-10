@@ -1,0 +1,18 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "C9 THE WORLDPOST and C11 WORLDPOST are near-duplicate labels with very high mutual similarity (0.754+), both covering identical international-news behavior. C11 is smaller (171, the minimum). Merge the smaller sibling; report merge on shrinking C11 instead \u2014 but C9 also flags. Recommend merging C11 into C9.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "PARENTING shrinking (219, below median) and very high similarity (0.785) to sibling C12 PARENTS; texts are essentially the same parenting/child behavior. The two represent one behavior; merge into C12.",
+    "create_pop_frac": null
+  }
+]

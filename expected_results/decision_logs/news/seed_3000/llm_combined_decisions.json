@@ -1,0 +1,10 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST is highly similar (0.749) to sibling WORLDPOST C11, which is the smallest cluster (171). These two clearly represent the same world-news behavior; consolidate.",
+    "create_pop_frac": null
+  }
+]

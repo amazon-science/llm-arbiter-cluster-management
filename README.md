@@ -23,12 +23,15 @@ results in the paper: the main results table, the focal significance tests, the 
 breakdowns, the richness spectrum, the supplementary figures and window-tolerance analysis, and the
 robustness studies (label-causality ablation, same-numeric-feature learned arbiter, oracle-tuned
 trigger upper bounds, signal parity). Data preparation, drift injection and the five baselines
-reproduce exactly with no LLM calls. Every result that involves the LLM arbiter requires your own
-LLM runs (about 1,350 calls for the main grid, about 1,200 for the label ablation and about 600
-for signal parity). A hosted model can change individual decisions, so those results are compared
-by mean and confidence interval, not exactly (see [below](#what-to-expect-from-the-llm-runs)). The
-paper's per-seed metrics, aggregate tables and robustness summaries are in `expected_results/`,
-and `scripts/07_compare_to_paper.py` compares your results against them.
+reproduce exactly with no LLM calls. The arbiter's decisions from the paper's main experiment
+ship in `expected_results/decision_logs/` (all 135 runs, with the LLM's reasoning for each
+decision), so the paper's LLM tables can be regenerated exactly without any LLM calls (see
+[Quick start](#quick-start)). New LLM runs cost about 1,350 calls for the main grid, about 1,200
+for the label ablation and about 600 for signal parity. A hosted model can change individual
+decisions, so new runs are compared by mean and confidence interval, not exactly (see
+[below](#what-to-expect-from-the-llm-runs)). The paper's per-seed metrics, aggregate tables and
+robustness summaries are also in `expected_results/`, and `scripts/07_compare_to_paper.py`
+compares your results against them.
 
 The three datasets are public: **MOOC** (SNAP), **News-Category** (Misra 2022) and **YooChoose**
 (RecSys 2015). No raw data is redistributed here. `scripts/00_download_data.py` downloads MOOC
@@ -85,8 +88,8 @@ prompts/                    the three arbiter prompt templates exactly as the ru
                             (the paper appendix shows a condensed version)
 frozen/                     paper inputs that are not exactly re-derivable (see below) + raw-data MD5s
 docs/                       scorer spec, report schema, experiment configuration
-expected_results/           the paper's per-seed metrics, aggregate tables and robustness
-                            summaries, for comparison
+expected_results/           the paper's per-seed metrics, aggregate tables, robustness
+                            summaries and LLM decision logs (decision_logs/), for comparison
 scripts/                    00..07 pipeline steps, robustness/, utilities
 tests/                      scorer unit tests
 ```
@@ -102,7 +105,10 @@ python scripts/02_inject_drift.py --dataset all          # 15 seeds, ~4 GB on di
 python scripts/03_run_experiment.py --dataset all --skip-llm   # baselines (~15-45 min per dataset, no LLM)
 python scripts/07_compare_to_paper.py                    # baselines should be EXACT
 
-# LLM arbiter: 1,350 Claude Opus 4.8 calls for the full grid. Resumable; re-run to continue.
+# LLM arbiter, EITHER (a) the paper's own decisions, no LLM calls: installs the shipped logs and
+# checks that each one re-scores to the paper's per-seed metrics against your step-02 ground truth
+python scripts/load_paper_decision_logs.py --dataset all
+# OR (b) new runs: 1,350 Claude Opus 4.8 calls for the full grid. Resumable; re-run to continue.
 export AWS_PROFILE=<profile with Bedrock access to us.anthropic.claude-opus-4-8>   # or:
 #   --backend anthropic   with ANTHROPIC_API_KEY set
 python scripts/03_run_experiment.py --dataset all
@@ -160,9 +166,10 @@ and x86-64 Linux:
   (`07_compare_to_paper.py` status `EXACT`).
 * With a stub LLM, the arbiter sends byte-identical prompts on every window and executes
   decisions identically to the code that produced the paper, for all 3 datasets × 3 modes.
-* On the paper's saved decision logs, `04_analyze.py` and `05_window_tolerance.py` regenerate the
-  main table, the focal significance tests, the per-action table, the cost table and the
-  window-tolerance table exactly.
+* On the paper's decision logs (`expected_results/decision_logs/`, installed with
+  `load_paper_decision_logs.py`), every log re-scores to the paper's per-seed metrics, and
+  `04_analyze.py` and `05_window_tolerance.py` regenerate the main table, the focal significance
+  tests, the per-action table, the cost table and the window-tolerance table exactly.
 
 ## What to expect from the LLM runs
 

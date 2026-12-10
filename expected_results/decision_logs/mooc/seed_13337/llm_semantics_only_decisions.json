@@ -1,0 +1,90 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 0,
+    "reasoning": "Label 'progressing through structured learning modules with repetitive practice' is essentially identical to cluster 0's structured-learning-with-repetitive-practice. Smallest of the trio (41 members) and shrinking into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 1,
+    "reasoning": "'Exploring content with repetitive engagement patterns' is a subset of cluster 1's 'exploring content with repetitive engagement and backtracking'. Smaller (125) and describes the same core exploration intent, shrinking into cluster 1.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 4,
+    "reasoning": "Cluster 0 'Progressing through structured learning content with repetitive practice' (189) is nearly identical to Cluster 4 'Progressing through structured learning content with repeated practice' (423). Cluster 0 is the smaller and describes the same behavior, so it should merge into the larger sibling 4.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Only 1 member remains this window \u2014 the 'repeating core activities with moderate session engagement' behavior has essentially stopped appearing, indicating the cluster has collapsed.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 7,
+    "reasoning": "Label and behavior ('exploring content with repeated engagement and backtracking/navigation patterns') are essentially identical to Cluster 7, which is substantially larger. Cluster 1 is the smaller sibling describing the same exploration-with-repetition intent, so it should fold into 7.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 7,
+    "reasoning": "Cluster 2's 'browsing content with frequent check-ins and returns' describes essentially the same exploring/repeated-engagement behavior as Cluster 7 'exploring content with repeated engagement and navigation patterns'. Cluster 2 is by far the smallest (86 members) and reads as a shrinking variant of Cluster 7's larger population.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Residuals are a substantial 8% of sessions and form a tight internal group (spread ratio 0.97, below average cluster spread), indicating one consistent new behavior not covered by existing content/practice/navigation labels rather than scattered noise.",
+    "create_pop_frac": 0.5049261083743842
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizable (350, 11.5%) and relatively tight (spread ratio 1.25), indicating one coherent behavior poorly explained by any existing engagement/learning cluster rather than scattered noise.",
+    "create_pop_frac": 0.6768558951965066
+  },
+  {
+    "window": 9,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window and only a placeholder label \u2014 the behavior it captured is no longer occurring.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residual group is large (410 sessions, 14.9%) and forms a relatively tight cluster (spread ratio 1.62, lower = one group not scattered noise), suggesting a coherent new behavior none of the five current clusters cover.",
+    "create_pop_frac": 0.837378640776699
+  },
+  {
+    "window": 11,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window and an unlabeled placeholder identity \u2014 the behavior it captured is no longer occurring.",
+    "create_pop_frac": null
+  }
+]

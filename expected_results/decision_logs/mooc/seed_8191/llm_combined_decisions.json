@@ -1,0 +1,50 @@
+[
+  {
+    "window": 5,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window and cohesion history frozen (0.322 repeated), indicating no new sessions. Its nearest sibling C6 is large and growing but the behavior itself has stopped receiving members. Dwindled to zero rather than a clear single-sibling migration event \u2014 retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Dramatic, standout signal: cohesion jumped 0.291->0.704 (Z=12.05, far above all others), huge std (0.735) indicating members spreading into distinct groups, and split improvement ratio 0.459 \u2014 by far the lowest, meaning sub-clusters are much tighter than the parent. The 'exploring/engagement/navigation' label plausibly conflates distinct browsing vs. navigating intents. Strong structural break warrants split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded persistently over five windows (0.275->0.556), highest-but-one Z (3.62), and split improvement ratio 0.509 \u2014 the strongest sub-structure signal in the population, indicating sub-clusters cut cohesion nearly in half. Sustained degradation plus clear sub-structure warrants a split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (83 sessions, 3.0%) and relatively tight (spread ratio 1.38, forming one group rather than scattered noise), suggesting a coherent emerging behavior not captured by existing centroids.",
+    "create_pop_frac": 0.02912621359223301
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window and cohesion worsened over history. Behavior no longer occurring; members did not migrate to a single sibling (nearest C11 only 0.911 and it's a generic bucket). Retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily and persistently over 5 windows (0.526\u21920.708 distance = worse), highest Z (2.13), large distance std (0.404) indicating dispersed members, and split ratio 0.641 (strongest sub-structure). Sustained degradation plus clear sub-grouping suggests two intents conflated.",
+    "create_pop_frac": null
+  }
+]

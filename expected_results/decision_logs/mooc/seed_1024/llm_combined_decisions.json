@@ -1,0 +1,74 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window after prior activity. Its behavior overlaps heavily with C6 (sim 0.960), but members dwindled to zero rather than a documented migration flow into one sibling \u2014 the behavior it captured has stopped occurring. RETIRE is appropriate.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (173 sessions, 5.5%) and forms a relatively tight coherent group (ratio 1.59, tighter than scattered noise), suggesting one consistent behavior not captured by any current centroid \u2014 warrants a new cluster.",
+    "create_pop_frac": 0.33192389006342493
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion jumped sharply from ~0.28 baseline to 0.493 (Z=7.28) with a huge distance std (0.537 vs mean 0.493) indicating a bimodal spread, and the lowest split improvement ratio group (0.656) \u2014 strong evidence two intents are being conflated. Very high similarity to C9 suggests the browsing/engagement behaviors are separating internally.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Sharp cohesion spike from ~0.28 baseline to 0.530 (highest Z=7.63) with the largest distance std (0.575 vs mean 0.530) \u2014 clearly bimodal \u2014 and the lowest split improvement ratio (0.613), the strongest sub-structure signal in the window. Two distinct behaviors are being conflated.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window and empty history \u2014 behavior no longer occurring, not migrating to a sibling. Retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 12,
+    "reasoning": "Small cluster (66) with 1.000 similarity to C12, essentially identical centroids and cohesion. The two represent the same behavior; merge the smaller into C12.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded persistently and steeply over all 5 windows (0.275->0.546, Z=3.43, the highest), AND split improvement ratio is the lowest (0.509) indicating strong sub-structure. Two channels agree: the learning-progression cluster is loosening and separating into distinct sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Zero members this window and cohesion had been steadily worsening. Behavior no longer occurring; members not migrating to a single sibling \u2014 dispersed. Retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded persistently and sharply (0.532\u21920.684, rising distance-to-centroid), highest std (0.382) indicating dispersed members, lowest split improvement ratio (0.650) indicating strong sub-structure. Sustained multi-window drift plus clear sub-group signal warrants a split.",
+    "create_pop_frac": null
+  }
+]

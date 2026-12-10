@@ -1,0 +1,18 @@
+[
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "Very high mutual similarity with C12 (0.816); C10 is smaller (224) and could fold into sibling \u2014 but pairing is bidirectional and stable, monitor. Naming C12 as target.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "Smallest-tier cluster (153) with very high similarity (0.766) to C9 far above population median; candidate for merging into highly-similar sibling.",
+    "create_pop_frac": null
+  }
+]

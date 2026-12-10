@@ -1,0 +1,26 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dropped to 0 this window. Its nearest sibling C6 is large and growing, but the description differs (moderate vs focused practice) and there's no evidence of directed migration into one specific sibling versus dispersal. Behavior has ceased this window \u2014 retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 2,
+    "merge_with": null,
+    "reasoning": "Cohesion history explodes 0.395\u21921.803 in one window with Z=19.57 \u2014 a massive, off-scale degradation vs all siblings. Split improvement ratio 0.215 is by far the lowest, indicating strong sub-structure. Members are dispersing (nearest sibling only 0.406 similarity, so not migrating to merge). The sharp drop in coherence plus clear sub-group structure signals two conflated behaviors.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded persistently across all 5 windows (0.389->0.670), Z 2.26, and distance std is very high (0.451 \u2014 far above peers), indicating dispersed members. Split ratio 0.784 shows sub-structure. The sustained monotonic loosening plus wide spread suggests two intents conflated within the 'structured learning modules' behavior.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 2,
+    "reasoning": "Tiny cluster (5 members, down toward zero) with cohesion collapsing (0.416\u21921.058 \u2014 extremely dispersed) and its label 'Focused browsing with repeated item comparisons' is essentially identical to sibling C2 (similarity 0.956). Rather than a distinct behavior it has dwindled and its remaining members align with a highly-similar sibling. Merge into C2.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily and sharply over all 5 windows (0.123\u21920.232, Z=5.29), the strongest sustained degradation here. Split improvement ratio of 0.506 indicates real sub-structure \u2014 sub-clusters are ~half the parent cohesion. This is the largest cluster (1091) and its behavioral label ('quick browsing with item comparison and revisits') plausibly conflates distinct intents that other siblings (C4/C9 'focused browsing') already capture separately. A persistent, non-blip degradation plus clear sub-structure warrants SPLIT.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window with only a two-window short history and no migration into a single sibling (nearest similarity 0.845 but nothing migrating). The behavior it captured is no longer occurring \u2014 dwindled to zero. RETIRE.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 5,
+    "merge_with": null,
+    "reasoning": "Dramatic and singular breakout: cohesion jumped 0.387->1.971 (Z=37.98, far above every other cluster), distance-to-centroid std exploded to 1.293, and split improvement ratio is 0.175 \u2014 by far the lowest here, indicating strong sub-structure. Nearest-cluster similarity collapsed to 0.458 (population min). Multiple channels converge on the members having fractured into distinct sub-groups. Warrants SPLIT.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (434 sessions, 12.4% of window) and tight (internal spread 0.236 vs avg 0.425, ratio 0.56), indicating one coherent cluster of sessions poorly explained by any current centroid rather than scattered noise. This warrants creating a new cluster to capture the emerging behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Strongest structural signal this window: cohesion degrading steeply and persistently (0.210\u21920.286\u21920.330\u21920.426\u21920.541), highest Z (3.16), and by far the lowest split improvement ratio (0.311) indicating members cleanly separate into distinct sub-groups. The sustained monotonic degradation plus clear sub-structure suggests two intents are being conflated under one 'focused browsing with repeated item comparisons' label.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Zero members, cohesion history is a single 0.000 entry \u2014 never established a real population and the behavior is not occurring. Degenerate empty cluster, retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Zero members, only a 0.000 cohesion entry, no established population. Degenerate/empty cluster capturing no active behavior, retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "RETIRE",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Zero members this window; cohesion history flat-lined at 0.541 (stale, no fresh data). Nearest sibling C4 similarity only 0.845 \u2014 not a strong single migration target, so dispersal/cessation rather than merge. Behavior has stopped.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "C9 'THE WORLDPOST' is smallest-ish (205) and near-duplicate of C11 'WORLDPOST' (similarity 0.785), same world-news behavior with same label essentially. Very negative cohesion Z. Two labels representing one behavior warrant merge into sibling C11.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "Smaller cluster (209, shrinking) with very high similarity (0.793) to C12 PARENTS; both cover overlapping parenting/family content. The two represent essentially the same behavior.",
+    "create_pop_frac": null
+  }
+]

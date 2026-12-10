@@ -1,0 +1,66 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS content (fatherhood, kids, family) is essentially the same behavior as cluster 10 PARENTING and is smaller; merge into PARENTING.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "WORLDPOST describes essentially the same international-affairs behavior as Cluster 9 THE WORLDPOST (Ukraine, Middle East, North Korea, Cuba). It is the smaller/shrinking of the two duplicate global-news clusters.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent lifestyle/how-to trivia cluster (sleep setup, fitness moves, fear response, curling stone trivia) not well covered by existing labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residuals form a moderately tight group (ratio 1.08) but texts are thematically varied (music awards, referendum, runes, autism meds, running form, champagne glasses) \u2014 no single coherent new story; leaning against, but residual coherence is borderline. Withholding CREATE.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small cluster now dominated by marriage/relationship-positive content overlapping heavily with WEDDINGS; shrinking (64 members) and no longer distinctly about divorce.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residuals form a tight-ish group of odd/quirky news items (celebrity court docs, referendum, classic car auction, baby names, C. diff, stolen bourbon) resembling weird/human-interest news not covered by existing labels.",
+    "create_pop_frac": 0.05564924114671164
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual group is sizable (191, ratio 1.07 relatively tight) and leans toward political/civic news like elections (Myanmar, Sturgeon/EU) and civic/social stories not fully captured; coherent enough to warrant a new cluster candidate.",
+    "create_pop_frac": 0.07401032702237521
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 19,
+    "merge_with": null,
+    "reasoning": "Residuals cohere around cost/price-of-things journalism (crash settlement, birth billing, drug cost) plus other news; tight residual group with a partial coherent money-in-the-news story not covered by existing clusters.",
+    "create_pop_frac": 0.09710391822827939
+  }
+]

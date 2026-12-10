@@ -1,0 +1,82 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "International news identical to Cluster 11 WORLDPOST; Cluster 9 is smallest (200) and duplicates the same behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual texts are unrelated to each other (spirituality, French elections, squats, German policy, braces, Rio sewage) \u2014 no single coherent new story; residual spread ratio near average suggests scattered noise, not one new behavior. Not creating despite listing \u2014 but no coherent new theme emerges, so decline.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent group of general news/how-to content (arguments, health facts, disasters, EU language) not well captured by existing labels; residual spread ratio is low indicating one emergent behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent general/breaking news grab-bag (terror surge, bankruptcy, Olympics, geopolitics, viral records) not well captured by existing topical clusters.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual texts (Bachelorette finale, Greece bailout, 23andMe, Hungarian migrant vote, birth control study, tailgating) are scattered rather than one coherent new behavior \u2014 however the residual group is moderately tight and topically diverse but not covered well; residuals do not tell ONE coherent new story, so CREATE is weak. Reconsidered: they are unrelated, so no coherent new behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 19,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a tight group (ratio 1.07) telling a consistent health/science-explainer story \u2014 HIV drugs, hip fractures, kitchen safety myths, science-explained topics \u2014 not covered by existing labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 20,
+    "merge_with": null,
+    "reasoning": "Residual texts (Moana, Paris climate deal, eye-test stroke study, MERS camels, Astros World Series) are diverse and do not form a single coherent new behavior story; however residual ratio is low suggesting some tightness \u2014 but the sample reads as unrelated topics. Prefer no creation. Marking as no coherent new story.",
+    "create_pop_frac": 0.047217537942664416
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 21,
+    "merge_with": null,
+    "reasoning": "Residuals cohere around consumer-economics/cost-of-living explainers (birth costs, mortgage rules, video's energy cost, class-action economics) \u2014 a personal-finance/consumer-cost story no cluster covers.",
+    "create_pop_frac": 0.08433734939759036
+  },
+  {
+    "window": 10,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Label is DIVORCE but members are reality dating shows, cuffing season, relationships \u2014 no divorce content; small and now describing relationship/entertainment behavior overlapping WEDDINGS dating theme.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 22,
+    "merge_with": null,
+    "reasoning": "Residual texts include personal-finance/credit topics (creditor facts, VA loans) that resemble Cluster 21 but also diverse; however the residual group is not one tight coherent story\u2014mixed archaeology, industry, fitness, sports. Low coherence; but personal-finance signals recur. Weak\u2014defaulting against strong create but residual ratio and recurring finance/creditor advice suggest an emerging how-to/personal-finance advice behavior not fully captured.",
+    "create_pop_frac": 0.11073253833049404
+  }
+]

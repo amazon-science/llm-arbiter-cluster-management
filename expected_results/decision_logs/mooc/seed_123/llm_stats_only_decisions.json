@@ -1,0 +1,42 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window after prior activity; no dominant sibling migration signal indicated. Membership dwindled to zero \u2014 candidate for retirement.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Cohesion spiked dramatically to 0.655 (from ~0.286), extreme Z=11.01, huge distance std=0.697, and lowest split ratio 0.495 indicating strong two-subgroup structure. Largest cluster (679) with clear internal fragmentation.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded persistently (0.27->0.43) across multiple windows with high Z (3.12) and lowest split improvement ratio (0.616), indicating two distinct emerging sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded sharply and persistently (0.389\u21920.723), highest Z (2.79), huge distance std (0.488), and split ratio 0.722 indicating substructure. Sustained deterioration consistent with two sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Membership has fallen to 0 this window. Nearest neighbor similarity only 0.857 (not a strong single migration target), consistent with dispersal rather than merge. Retire.",
+    "create_pop_frac": null
+  }
+]

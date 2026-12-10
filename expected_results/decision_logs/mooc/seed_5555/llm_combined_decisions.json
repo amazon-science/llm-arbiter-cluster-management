@@ -1,0 +1,58 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 4,
+    "reasoning": "Smallest cluster (41 members, shrinking), extreme negative cohesion Z (-6.48), and nearly identical label to C4 'Progressing through structured learning content with repeated practice' at 0.958 similarity. Members appear to be dispersing into a highly-similar sibling representing the same behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window and cohesion history frozen (0.322,0.322) indicating no fresh data. Its nearest sibling C6 is large and healthy; but there's no evidence of members migrating specifically into C6 this window \u2014 the cluster simply emptied out. Behavior has stopped occurring; retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "191 residual sessions (6.1%) form a moderately coherent group (ratio 2.11) poorly explained by any centroid \u2014 but this is borderline. However spread is 2x cluster avg, only weakly tight; on its own not clearly one story. Deferring: NO strong single-behavior signal, so I do not create.",
+    "create_pop_frac": 0.33192389006342493
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded to 0.764 (Z=11.39, far above all others) with huge std (0.771), and split improvement ratio 0.445 is by far the lowest \u2014 strong sub-structure. This is a sustained degradation (0.325->0.764) coupled with the split-ratio channel indicating two sub-groups; the 'browsing then engaging' label plausibly conflates two intents. Split warranted.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Tiny cluster (15 members), extremely high distance-to-centroid (1.327) and low split ratio (0.243) indicating incoherence, only weak similarity (0.814) to nearest. Dispersed poorly-fit sessions rather than a coherent behavior; not migrating to one sibling. Candidate to retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (115 sessions, 3.8%) and reasonably cohesive (ratio 1.27, forming one tight-ish group rather than scattered noise), suggesting a coherent emerging behavior not captured by existing centroids.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded substantially and persistently (0.33 to 0.586) with high Z (2.21) and very large distance std (0.288), the highest in the population. Split improvement ratio 0.707 indicates meaningful sub-structure. Distance dispersion suggests two intents (structured practice) conflated.",
+    "create_pop_frac": null
+  }
+]

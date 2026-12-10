@@ -1,0 +1,58 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window with no cohesion signal to compute. Its nearest sibling C6 is large and growing, but there is no evidence its former members migrated en masse into one sibling versus dispersing; population dwindled to zero. Behavior no longer occurring \u2014 retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has climbed steeply and persistently (0.214\u21920.591) with a very high Z (4.48), high distance std (0.617), and a low split improvement ratio (0.557) indicating real sub-structure. The behavior \u2014 'structured learning with repetitive practice' \u2014 plausibly conflates distinct sub-behaviors now separating. Sustained multi-window degradation plus splittable structure warrants SPLIT.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Extreme, sustained cohesion jump (0.325\u21920.716) with the highest Z in the window (10.28), very high distance std (0.742), and the lowest split improvement ratio (0.475) \u2014 strong sub-structure. 'Browsing then engaging' plausibly splits into distinct browse vs. engage intents. Clear structural degradation warrants SPLIT.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 11,
+    "reasoning": "Small cluster (43), only one window of history, nearest neighbor C11 has near-identical similarity (0.999) and identical generic placeholder label \u2014 the two are essentially the same behavior. Merge the smaller into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded persistently and steeply over successive windows (0.389->0.654), high Z (2.20), and very high distance std (0.437) indicating members separating into sub-groups. Sustained multi-window rise in intra-distance signals two intents conflating in this learning-progression cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Sharpest sustained cohesion degradation this window (0.277->0.553, Z=3.71, monotonic over 5 windows) combined with the lowest split improvement ratio (0.495) indicating strong sub-structure. Clear persistent structural shift, not a blip; two sub-behaviors emerging.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Zero members this window and no nearest-sibling migration indicated; the behavior it captured (already near-duplicate of C0/C13) has stopped appearing. Members dwindled to zero rather than concentrating into one sibling \u2014 retire.",
+    "create_pop_frac": null
+  }
+]

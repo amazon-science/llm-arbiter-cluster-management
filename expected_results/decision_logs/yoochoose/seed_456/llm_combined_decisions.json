@@ -1,0 +1,74 @@
+[
+  {
+    "window": 3,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Down to 5 members with cohesion history exploding (0.416\u21921.058) and huge distance dispersion (mean 1.058, std 0.805). Members are scattering far from centroid rather than concentrating in one sibling \u2014 dispersal, not migration. The behavior is fading and members are poorly held; retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has climbed steadily and persistently across all 5 windows (0.125\u21920.132\u21920.167\u21920.233\u21920.369) \u2014 this is a sustained, monotonic degradation not a one-window blip, unlike the single-window bumps seen in siblings. It is the largest cluster (823 members), has the highest distance-to-centroid mean/std (0.369/0.172) indicating a loose, spread-out population, and the lowest split improvement ratio among large clusters (0.516) suggesting genuine sub-structure. The behavior ('quick browsing with comparison AND revisits') plausibly conflates two intents. Evidence supports a real split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 5% of window) and tight (internal spread 0.391, ratio 0.84 below avg cluster spread) \u2014 indicating one coherent group of poorly-explained sessions rather than scattered noise, consistent with an emerging behavior no current centroid captures.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Placeholder cluster with 0 members and cohesion 0.000. No behavior occurring; members not migrating to a sibling. Empty shell should be retired.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 5,
+    "merge_with": null,
+    "reasoning": "Dramatic and singular: cohesion jumped 0.388->1.964 (Z=36.90), distance std exploded to 1.295, and split improvement ratio is 0.176 \u2014 far lower than any other cluster, indicating strong sub-structure where splitting hugely improves cohesion. Nearest sibling similarity dropped to 0.452 (isolated). This is a genuine structural fracture into distinct sub-behaviors, not shared noise.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window and cohesion history is just ['0.000'] \u2014 the behavior is no longer occurring and members have not migrated to a specific sibling (nearest only 0.913). Empty placeholder should be retired.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (351 sessions, 10% of window) and notably tight (internal spread 0.238 vs avg 0.418, ratio 0.57), indicating one coherent group rather than scattered noise sitting far from all centroids \u2014 signals a new emerging behavior.",
+    "create_pop_frac": 0.0038095238095238095
+  },
+  {
+    "window": 9,
+    "action": "RETIRE",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Members dropped to 0 this window. Cohesion history is frozen (0.454, 0.454) reflecting no new data. Its nearest sibling C12 is highly similar (0.989), but with zero members the behavior has stopped occurring rather than migrating in bulk \u2014 the members dispersed. RETIRE fits the empty, inactive state.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Zero members this window with cohesion history collapsed to 0.000. The behavior it captured is no longer occurring and members have not migrated to one specific sibling (nearest similarity only 0.897). Empty and inactive \u2014 retire.",
+    "create_pop_frac": null
+  }
+]

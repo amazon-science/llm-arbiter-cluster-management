@@ -1,0 +1,66 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST now describes the same international news/conflict behavior as cluster 11 WORLDPOST; it is the smaller and should merge into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual sessions cluster around self-actualization, personal spiritual growth, and 'becoming your best self' content (Devotion, Self-Actualization, Helping Someone With Substance Abuse) not covered by WELLNESS's health focus \u2014 a coherent personal-growth/self-help behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residuals form a fairly tight group of odd/quirky human-interest and offbeat news (Oscar trivia, reindeer lightning, baby name, rhino horn, bobsled) not covered by any current label.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual texts form a coherent light 'trivia/oddity general-interest' cluster \u2014 celebrity gossip, quirky facts, record-baby, dollar value, DNA gadget, Final Four tickets \u2014 not cleanly covered by existing labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small and shrinking; content is now about marriage, love signs, engagements, romance \u2014 essentially the same behavior as WEDDINGS rather than divorce.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS content (daughter, school, mother-daughter, newborn) now describes the same parenting/family behavior as Cluster 10 PARENTING; shrinking into that sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "188 residual sessions form a moderately tight group with a coherent everyday-practical-advice theme (water scarcity, smoke alarm safety, coping with cancer, banking tips, gluten-free baking) not captured by existing labels.",
+    "create_pop_frac": 0.09466437177280551
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 19,
+    "merge_with": null,
+    "reasoning": "Residual texts are elevated (193, 4.9%) and lean toward a coherent personal-finance/how-to-money story (IRAs, buying a racehorse cheap, debt), but the mix also includes politics and diaper rash \u2014 spread ratio 1.07 suggests a loosely coherent emerging cluster around practical personal-finance/consumer how-to not covered elsewhere.",
+    "create_pop_frac": 0.11243611584327087
+  }
+]

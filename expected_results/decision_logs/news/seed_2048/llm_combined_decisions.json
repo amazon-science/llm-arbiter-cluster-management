@@ -1,0 +1,34 @@
+[
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (225, 5.6%) with a relatively tight spread (ratio 1.08) and texts form a coherent self-help/personal-improvement + women's lifestyle theme (overcoming fear, life change, fitness for women, relationship advice) not captured by any existing cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST is near-duplicate of C11 WORLDPOST (similarity 0.765, highest cross-pair besides the parenting pair). Both cover international news identically; they represent the same behavior and should merge.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "PARENTING is highly similar to C12 PARENTS (0.816) and is the smaller/shrinking of the pair. Texts are indistinguishable parenting content; merge into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small shrinking cluster (60 members) whose representative texts are dominated by marriage/dating/relationship content rather than divorce, and it is highly similar (0.629) to sibling C14 WEDDINGS. Behavior now overlaps heavily with weddings; recommend merge.",
+    "create_pop_frac": null
+  }
+]

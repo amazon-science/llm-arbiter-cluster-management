@@ -1,0 +1,42 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window with no single sibling absorbing them (nearest C6 at 0.960 but membership went to zero via dispersal over windows). Consistent with retirement.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Dramatic sustained-into-spike cohesion jump (0.325->0.798), extreme Z=12.17, huge distance std (0.792), lowest split improvement ratio (0.426 indicating strong sub-structure), and nearest-neighbor similarity dropped to 0.796 (lowest). Strong evidence the cluster now contains two distinct sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded persistently (0.27->0.45) with highest split improvement (0.571, most sub-structure), and elevated Z-score 3.16; sustained multi-window shift consistent with two sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded persistently and sharply (0.389->0.704) over multiple windows with very high distance std (0.473), the worst in the population. Consistent with two distinct sub-groups forming.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window with no similar sibling to migrate to (nearest sim only 0.848); cohesion history shows disappearance rather than migration.",
+    "create_pop_frac": null
+  }
+]

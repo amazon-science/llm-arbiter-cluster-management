@@ -1,0 +1,50 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window with no indication of migration into one specific sibling; cohesion history flat/stale. Consistent with dispersal and retirement.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Cohesion spiked from ~0.29 to 0.704 (Z 12.05), huge std 0.735, and split ratio 0.459 \u2014 by far the lowest, indicating two distinct sub-groups. Large member count (689) and dramatic, structurally-consistent divergence justify a split despite single-window jump given the magnitude and low split ratio.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded persistently over multiple windows (0.27->0.44) with high Z (3.18) and lowest-tier split ratio 0.591 indicating meaningful sub-structure.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 5,
+    "merge_with": null,
+    "reasoning": "Sharp sustained cohesion jump culminating in extreme Z (10.42) and the lowest split improvement ratio (0.470), strongly consistent with two emerging sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion climbing sharply and persistently (0.389->0.693) over five windows, very high distance std (0.458) indicating dispersed heterogeneous members, and split ratio 0.737 suggesting real substructure. Sustained degradation.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Members have dwindled to 0 this window with no single highly-similar sibling (nearest similarity only 0.848); members dispersed rather than migrated.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 4,
+    "reasoning": "Smallest cluster (41 members), most volatile cohesion history (0.259/0.269/0.231 \u2014 a sharp drop), extreme negative Z (-6.48). Its nearest neighbor C4 (0.958) is nearly identical in label ('structured learning modules with repetitive practice' vs 'structured learning content with repeated practice'). Shrinking, degrading, and semantically redundant with a healthy sibling \u2014 merge into C4.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window with prior stable population; the behavior has stopped occurring. Nearest sibling C6 is highly similar (0.960), but there is no evidence members migrated there rather than simply disappearing \u2014 C6 shows normal counts. Behavior dwindled to zero, retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from a stable 0.214\u20130.325 run to 0.798 in one window (Z=12.17, far above all others), distance std 0.792 is enormous, and split improvement ratio 0.426 is by far the lowest \u2014 strong evidence the cluster now contains clearly separable sub-groups. The label 'browsing then engaging with learning activities' plausibly conflates two intents (browse vs. activity engagement). Both channels align on genuine internal structure.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion history shows sharp sustained rise in distance-to-centroid (0.331\u21920.710) with very large std (0.416) \u2014 members are dispersing widely. Largest cluster (450), Z 2.54. The high distance variance plus split ratio 0.791 suggests two distinct sub-behaviors emerging within the structured-learning group.",
+    "create_pop_frac": null
+  }
+]

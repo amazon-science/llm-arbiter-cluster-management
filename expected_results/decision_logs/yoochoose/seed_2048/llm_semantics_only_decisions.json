@@ -1,0 +1,122 @@
+[
+  {
+    "window": 2,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "143 residual sessions (4.7%) with a low spread ratio (2.49) form a relatively tight group not explained by any current cluster, suggesting one consistent new behavior distinct from the existing comparison/revisit families.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 7,
+    "reasoning": "Small (26) and its 'repetitive browsing with frequent item revisits and comparisons' identity is essentially identical to the larger cluster 7 (131). Shrinking into a sibling with the same behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 0,
+    "reasoning": "Tiny (23) with 'focused browsing with repeated item comparisons and revisits' \u2014 indistinguishable from the far larger cluster 0's comparison-and-revisit behavior. Shrinking into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 1,
+    "reasoning": "Small (71) with 'focused browsing with repeated item consideration patterns', the same behavior as the larger cluster 1 (161). Shrinking into its sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 9,
+    "reasoning": "Only 9 members, 'focused browsing with repeated item comparisons' \u2014 identical label to the dominant cluster 9 (845). Clearly shrinking into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 9,
+    "reasoning": "Label 'Focused browsing with repeated item consideration patterns' is essentially identical behavior to cluster 4/9's repeated item comparison story, and at 204 members it is one of the smaller focused-browsing clusters shrinking into the shared behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 6,
+    "merge_with": 9,
+    "reasoning": "'Focused browsing with repeated item views and exploration' is a near-duplicate of the focused-browsing comparison behavior; at 209 members it is a small cluster describing the same intent and folding into the dominant sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 7,
+    "merge_with": 9,
+    "reasoning": "'Repetitive browsing with frequent item re-visits and comparisons' describes the same repeated-comparison behavior; smallest of the browsing clusters (83) and shrinking into the larger comparison cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizable (112 sessions, 4.7%) and relatively tight (spread ratio 2.12, not scattered noise), suggesting one consistent behavior poorly explained by any current cluster \u2014 a candidate new behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window \u2014 the behavior it captured is no longer occurring.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 4,
+    "merge_with": 9,
+    "reasoning": "Cluster 4 shares an identical label with Cluster 9 ('Focused browsing with repeated item comparisons') and is the smaller of the two, indicating it is shrinking into its sibling. Merge into 9.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 9,
+    "reasoning": "Cluster 0's 'Quick browsing with item comparison and revisits' is behaviorally the same intent as Cluster 9's 'Focused browsing with repeated item comparisons' \u2014 both center on browsing with repeated item comparisons. Cluster 0 (811) is the smaller of the two, so it should merge into the larger, more populous Cluster 9.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "The residual group is large (312 sessions, 10.2%) and unusually tight (internal spread 0.394 vs 0.914 avg; ratio 0.43), indicating one cohesive behavior rather than scattered noise. These sessions are poorly explained by either existing cluster, consistent with an emerging behavior that no current cluster represents.",
+    "create_pop_frac": 0.6782608695652174
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "A substantial residual group (463 sessions, 13.2% of window) is poorly explained by any current cluster and forms one tight cluster (spread ratio 0.77, tighter than average), indicating a coherent emerging behavior rather than scattered noise that none of the existing three clusters represent.",
+    "create_pop_frac": 0.8514285714285714
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Zero members this window. The behavior this cluster captured is no longer occurring, indicating it has stopped appearing.",
+    "create_pop_frac": null
+  }
+]

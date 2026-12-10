@@ -1,0 +1,26 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST is highly similar (0.780) to sibling C11 WORLDPOST; both cover identical world-news behavior. Extreme negative cohesion Z reflects near-duplicate sibling. Slightly smaller/declining membership. Merge into C11.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS reps are indistinguishable from C10 PARENTING (similarity 0.787); same parenting behavior. Smaller cluster; merge into the larger sibling C10.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small (72 members) and its labeled behavior (divorce) is not represented in reps \u2014 texts are about marriage, love, relationships, anniversaries, matching sibling C14 WEDDINGS (similarity 0.609). Rising cohesion reflects it converging toward wedding/marriage content. Merge into weddings.",
+    "create_pop_frac": null
+  }
+]

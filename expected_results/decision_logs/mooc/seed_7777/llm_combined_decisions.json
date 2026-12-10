@@ -1,0 +1,58 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 4,
+    "reasoning": "Smallest cluster (41 members), most extreme negative cohesion Z (-6.48 excluding C8's baseline), and near-identical behavioral label to C4 'Progressing through structured learning content with repeated practice' (similarity 0.958). Members appear to be dwindling into a highly similar sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window after previously being populated. Cohesion history shows no migration signal toward a single sibling \u2014 its nearest (C6, 0.960) absorbed general activity but C6 also grew broadly. The moderate-engagement behavior has dwindled to nothing; retire rather than merge since dispersal, not targeted migration, is indicated.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion jumped sharply from ~0.280 to 0.578 in one window (Z=9.75, highest here) and distance std 0.633 is by far the largest, indicating members dispersing into distinct sub-groups. Split improvement ratio 0.561 is among the lowest, showing strong sub-structure. Behavior 'exploring with backtracking' plausibly conflates two intents. Sustained degradation plus dispersion warrants a split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Cohesion spiked from 0.325 to 0.601 (Z=7.73) with huge distance std 0.647, indicating members spreading into distinct sub-groups. Split improvement ratio 0.567 among lowest. Same pattern as C1. 'Browsing then engaging' likely now conflating separate intents \u2014 dispersion plus substructure supports split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 11,
+    "reasoning": "Placeholder-named cluster with similarity 1.000 to C11, identical cohesion (~0.394) and behavior profile. These two represent essentially the same behavior; merge the smaller-history/redundant pair.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion has climbed steadily and sharply (0.331\u21920.521\u21920.493\u21920.567\u21920.692), highest distance-to-centroid (0.692) and very high std (0.386) \u2014 a large dispersed cluster (474 members) with worsening internal distances. Split ratio 0.703 indicates real sub-structure. Sustained degradation of tightness suggests two conflated behaviors.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (82 sessions, 3%) and relatively tight (ratio 1.78 indicates one coherent group rather than scattered noise), poorly explained by any current centroid \u2014 a candidate emerging behavior worth capturing.",
+    "create_pop_frac": 0.012135922330097087
+  }
+]

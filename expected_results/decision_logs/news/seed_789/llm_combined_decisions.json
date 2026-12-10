@@ -1,0 +1,26 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "Smallest cluster (171, well below median 263) and near-duplicate of C9 THE WORLDPOST at similarity 0.756 \u2014 essentially the same world-news behavior split across two labels. As the smaller sibling it is the merge candidate into C9.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS shares 0.807 similarity with C10 PARENTING \u2014 essentially the same behavior (parenting/motherhood/fatherhood). C12 has the lowest cohesion Z (-1.80) and declining cohesion while C10 is stable and more cohesive, indicating C12's members overlap into its near-twin sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small (69 members), and its representative texts have drifted into relationships/marriage/love-life content nearly indistinguishable from weddings; nearest sibling C14 WEDDINGS at 0.601 similarity (highest in window). The DIVORCE identity is no longer distinct from weddings-relationships. Merge into C14.",
+    "create_pop_frac": null
+  }
+]

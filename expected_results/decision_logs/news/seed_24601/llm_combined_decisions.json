@@ -1,0 +1,18 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST has nearest-neighbor similarity 0.770 with C11 WORLDPOST \u2014 near-duplicate labels and overlapping global/refugee/conflict content. These represent essentially the same behavior. C9 has lower cohesion Z (-1.89) and is the candidate to merge into C11.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "PARENTING is the smallest cluster (197) and its nearest neighbor C12 PARENTS is extremely similar (0.802); the two capture the same parenting behavior. Merge the smaller PARENTING into PARENTS.",
+    "create_pop_frac": null
+  }
+]

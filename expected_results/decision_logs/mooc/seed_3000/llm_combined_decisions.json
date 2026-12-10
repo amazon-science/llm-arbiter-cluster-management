@@ -1,0 +1,42 @@
+[
+  {
+    "window": 5,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dropped to 0 this window with flat frozen cohesion history (0.322 repeated), indicating no new sessions. Nearest sibling C6 is similar (0.96) but the behavior is not clearly migrating to one sibling \u2014 it has simply ceased. Behavior no longer occurring warrants RETIRE.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion jumped from ~0.28 to 0.709 in a single window (Z=13.46, by far the highest) with a very high distance std (0.744) \u2014 members are dispersing sharply. Split improvement ratio 0.457 is the lowest, indicating strong latent sub-structure. The large member count and 'exploring with backtracking' behavior plausibly conflates distinct intents. Meaningful, actionable dispersion.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily and persistently over 5 windows (0.393->0.644), Z=2.12, with a large distance-std (0.398) indicating dispersed sub-groups. Split ratio 0.743 supports emerging sub-structure. Sustained, monotonic drift away from its structured-learning behavior warrants a split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Strongest sustained degradation: cohesion rose monotonically 0.281->0.565 over 5 windows, Z=3.37, and split ratio 0.490 is the lowest here \u2014 clear evidence members separate into distinct sub-groups. Consistent with two conflated learning-practice intents. SPLIT.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window. Cohesion history reflects prior state but the behavior is no longer occurring and members did not clearly migrate to one sibling. Structured-learning-practice behavior has stopped for this cluster.",
+    "create_pop_frac": null
+  }
+]

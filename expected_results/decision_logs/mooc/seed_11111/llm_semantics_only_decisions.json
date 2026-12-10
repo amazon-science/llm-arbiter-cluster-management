@@ -1,0 +1,82 @@
+[
+  {
+    "window": 2,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Residual group is sizable (150 sessions, 7%) and relatively tight (ratio 1.92 indicating one group rather than scattered noise), suggesting a coherent new behavior not covered by existing exploration/practice/browsing labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 4,
+    "reasoning": "Label 'Progressing through structured learning content with repetitive practice' is essentially identical to Cluster 4 ('Progressing through structured learning content with repeated practice') and Cluster 3. Cluster 0 (114) is smaller than Cluster 4 (160) and represents the same behavior, so it should fold into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 4,
+    "reasoning": "'Progressing through structured learning modules with repetitive practice' is a near-verbatim duplicate of Clusters 0 and 4. As the smallest of the three (41 members), it is shrinking into the larger structured-learning-practice sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 7,
+    "reasoning": "'Exploring content with repetitive engagement patterns' is essentially the same as Cluster 7 ('Exploring content with repeated engagement and navigation patterns') minus only the navigation phrasing. Cluster 5 (125) is the smaller and folds into Cluster 7 (312).",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 7,
+    "reasoning": "Cluster 1's 'exploring content with repetitive engagement and backtracking' is behaviorally near-identical to Cluster 7's 'exploring content with repeated engagement and navigation'. Cluster 1 (316) is the smaller of the two and describes the same exploration+repetition intent, so it should fold into the larger Cluster 7 (720).",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window; the 'repeating core activities with moderate engagement' behavior is no longer appearing and overlaps with cluster 6, indicating it has vanished.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 7,
+    "reasoning": "Small (73 members) cluster whose 'browsing with frequent check-ins and returns' behavior is essentially the same exploration-with-repeated-engagement/navigation story captured by the much larger Cluster 7; it appears to be shrinking into that sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizable (218 sessions, 8.1%) with a spread ratio of 1.18 indicating a relatively cohesive group rather than scattered noise \u2014 suggesting a consistent emerging behavior not covered by the five existing learning/practice/browse clusters.",
+    "create_pop_frac": 0.5049261083743842
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Residual sessions (361, 11.8% of window) form a relatively tight, cohesive group (spread ratio 1.39, closer to one group than scattered noise) that no current cluster explains \u2014 a candidate coherent new behavior worth capturing.",
+    "create_pop_frac": 0.6768558951965066
+  },
+  {
+    "window": 9,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window \u2014 the behavior this cluster captured is no longer occurring.",
+    "create_pop_frac": null
+  }
+]

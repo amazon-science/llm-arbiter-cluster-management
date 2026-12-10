@@ -1,0 +1,58 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window; nearest sibling similarity moderate (0.96) with no evidence of concentrated migration to one cluster. Dispersed to empty over windows warrants retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "174 residual sessions (5.5%) form a relatively tight group (spread ratio 1.65) poorly explained by any centroid, suggesting a sizeable emerging behavior worth a new cluster.",
+    "create_pop_frac": 0.33192389006342493
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from 0.326 to 0.827 (Z 12.65, far above all others), distance std 0.803, and split improvement ratio 0.413 (lowest, strong sub-structure). The magnitude and coherent multi-signal shift indicate two distinct sub-groups formed, not noise.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window and near-zero cohesion history; empty cluster with no migration target, dispersed.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Sustained cohesion degradation over multiple windows (0.27->0.46), high Z (3.33), and lowest split improvement ratio (0.572) indicating strong emergent sub-structure \u2014 consistent with two distinct sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion rising sharply and persistently (0.393->0.701) with very high std (0.463) indicating dispersion; distance-to-centroid far worse than peers, consistent with two distinct sub-groups forming.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Zero members this window after fluctuating small history; membership has dwindled to nothing, dispersed rather than migrated to one sibling.",
+    "create_pop_frac": null
+  }
+]

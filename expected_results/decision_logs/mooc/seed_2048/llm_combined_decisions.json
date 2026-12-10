@@ -1,0 +1,42 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window after a stable history. Its nearest sibling C6 (sim 0.960) is large and healthy, but the signal here is dwindling to zero rather than a documented migration; behavior has ceased for this cluster. Empty cluster warrants retirement.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from ~0.29 to 0.715 in one window (Z=12.04), enormous std (0.741), and split ratio 0.455 is by far the lowest \u2014 strong sub-structure. The sharp degradation plus clear internal separation indicates two distinct behaviors now conflated in this large (708) cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion has risen sharply and persistently (0.389->0.655) with very high centroid distance std (0.420) \u2014 the largest dispersion here. Split ratio 0.761 indicates real sub-structure. Rising mean distance plus wide spread suggests two intents being conflated in this learning-progression cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Steep sustained cohesion climb (0.275->0.550) with highest Z-score (3.47) and the lowest split improvement ratio (0.514), strongly indicating the members separate into distinct sub-groups. Degradation is persistent across windows, not a blip \u2014 genuine structural drift.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Zero members this window after prior activity; behavior no longer occurring. Cohesion history was a stale artifact. Members not migrating to one sibling \u2014 dispersal/cessation, so retire.",
+    "create_pop_frac": null
+  }
+]

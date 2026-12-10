@@ -1,0 +1,82 @@
+[
+  {
+    "window": 3,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Only 5 members with cohesion having blown up (0.416\u21921.058) and huge distance (mean 1.058, std 0.805) \u2014 members are dispersing, not tightly migrating to one sibling. Nearest sibling similarity 0.956 exists but the pattern is dwindling+scattering rather than clean migration, indicating the behavior is fading out. Retire the near-empty, dispersed cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has risen steadily and sharply across all 5 windows (0.123\u21920.232, Z=5.37), a sustained degradation not a blip. Split improvement ratio of 0.505 signals strong internal sub-structure. As the largest cluster (1092 members) with a nearby sibling sharing a near-identical label, it likely now conflates two related browsing intents. Both channels align toward a split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 5% of window) and tight (internal spread 0.391 vs avg 0.543, ratio 0.72), indicating one coherent group poorly explained by any centroid rather than scattered noise. This forms a plausible consistent new behavior warranting a new cluster.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window and only a two-window sparse history; the behavior placeholder is not receiving any sessions and members have not migrated to a specific sibling (nearest similarity only 0.841). Empty and inactive \u2014 retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 5,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded to 1.682 (Z=30.87) far beyond its own baseline (~0.27-0.39) and beyond the general window drift, with high centroid std (1.330) indicating members dispersed into distinct groups. Split improvement ratio 0.204 is the lowest in the population, strongly signaling genuine sub-structure. This is a large, sustained-into-collapse degradation, not a modest blip \u2014 two intents now conflated.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Cohesion jumped to 1.099 (Z=40.26) from a stable ~0.24-0.29 baseline, with very high centroid std (1.196) showing members spread into separate groups. Split improvement ratio 0.315 is second-lowest, indicating real sub-structure. Sharp, dispersing degradation beyond any global drift \u2014 two behaviors now conflated.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window with a placeholder label and only a single 0.000 cohesion entry. Empty and inactive \u2014 the behavior (if any) is not occurring. Retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 5,
+    "reasoning": "Down to a single member with cohesion drifting worse (0.455) and a near-identically-labeled sibling C5 (same label 'Focused browsing with repeated item consideration patterns', similarity 0.920). A one-member cluster whose behavior is fully represented by a healthy sibling should merge into C5.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Members have dwindled to 0 this window and cohesion history shows rising/dispersing values (up to 0.559). Nearest sibling similarity only 0.859 \u2014 not a strong single migration target, so this is dispersal rather than merge. The behavior has stopped occurring.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 12,
+    "reasoning": "Similarity to C12 is 1.000 \u2014 the two clusters are essentially identical behaviors (both unlabeled Cluster_12/13, stable cohesion ~0.396, near-zero std). C13 is the smaller (137 vs 307) and represents the same behavior as C12. Merge C13 into C12.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 2,
+    "reasoning": "Tiny (9 members) and cohesion has blown up 0.416->0.930->1.091 with huge distance std (0.867) \u2014 dispersing/degrading. Split ratio 0.287 is very low but on a 9-member cluster that reflects instability, not two real behaviors. It is highly similar to C2 (0.964) which shares essentially the same repetitive-comparison behavior, so merge the shrinking degenerate cluster into C2.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily and persistently over the last 5 windows (0.123\u21920.232), nearly doubling, with a very high Z-score of 5.32 \u2014 far above the population median. The split improvement ratio of 0.505 indicates strong sub-structure, meaning the cluster now separates into two meaningful sub-groups. As the largest cluster (1092 members) this drift is significant and sustained, not a one-window blip. The label 'Quick browsing with item comparison and revisits' plausibly conflates distinct browsing intents. Both channels align toward a genuine structural split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 5% of window) and notably tight (internal spread 0.393 vs avg 0.552, ratio 0.71), indicating one coherent new behavior far from all centroids rather than scattered noise. Warrants a new cluster.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window, placeholder label 'Cluster_10', only two brief history entries. The behavior is not occurring and members have not migrated to one specific sibling (0.839 to C0 is generic). Retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion jumped from ~0.20 baseline to 0.654 in one window with Z=20.83 and very large distance std (0.887), and split improvement ratio 0.486 indicates real sub-structure. The 'consideration patterns' label overlaps closely with siblings, and the dispersion suggests two intents now conflated. Sustained low prior cohesion followed by sharp degradation warrants a split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 5,
+    "merge_with": null,
+    "reasoning": "Extreme one-window cohesion explosion (0.383->1.840, Z=40.65) with large std (1.318) AND the lowest split improvement ratio here (0.185), strongly indicating the cluster has fractured into distinct sub-groups. Both channels agree on real internal separation; warrants a split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window, generic placeholder label, cohesion history just ['0.000']. Behavior no longer occurring and no migration target evident; retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 4,
+    "reasoning": "Small (19 members), shares identical label 'Focused browsing with repeated item comparisons' with C4 at 0.980 similarity \u2014 highest sibling similarity among labeled pairs. Low split ratio and shrinking presence relative to C4's 562 members suggest these represent the same behavior. Merge into C4.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 5,
+    "reasoning": "Small (13), unlabeled placeholder cluster with near-identical similarity (0.999) to the large stable C5 which shares the same behavioral profile. It represents essentially the same behavior as C5 and is small \u2014 fold it into C5.",
+    "create_pop_frac": null
+  }
+]

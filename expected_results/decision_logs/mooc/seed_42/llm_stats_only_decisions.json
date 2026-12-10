@@ -1,0 +1,58 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window with no migration into a single sibling (nearest C6 sim 0.96 but no shrinking-to-sibling pattern evident); membership has dwindled to zero, indicating dispersal/retirement.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has climbed steadily over five windows (0.214\u21920.591) with a jump to 0.591 and Z=4.48; distance std (0.617) is very high and split ratio 0.557 indicates strong sub-structure. Sustained degradation, not a blip.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Dramatic cohesion spike (0.325\u21920.716) with extreme Z=10.28, huge distance std (0.742), and lowest split ratio 0.475 indicating strong sub-structure. Clear structural degradation.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 11,
+    "reasoning": "Small cluster with perfect 1.000 similarity to sibling C11; near-identical cohesion/distance profiles suggest the two are the same behavior \u2014 merge smaller into C11.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion has risen steadily and persistently (0.389->0.654) over 5 windows with very high distance std (0.437) and lowest neighbor similarity (0.793); split ratio 0.771 indicates real sub-structure \u2014 sustained degradation.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion climbing steeply and monotonically (0.277->0.553), highest Z (3.71), and lowest split improvement ratio (0.495) strongly indicating two distinct sub-groups forming persistently.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window; empty cluster with no active membership. Retire.",
+    "create_pop_frac": null
+  }
+]

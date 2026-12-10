@@ -1,0 +1,10 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "Smallish cluster with very high similarity (0.813) to C12 and to C11/C9 cluster group; overlapping siblings suggest redundancy. Merge into C12.",
+    "create_pop_frac": null
+  }
+]

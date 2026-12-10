@@ -1,0 +1,90 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members have dwindled to 0 this window and cohesion history shows dispersion (rose to ~1.06); no single sibling absorbing members (nearest sim 0.953 not dominant). Consistent with retirement after dwindling toward zero.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily over the last 5 windows (0.123\u21920.125\u21920.132\u21920.168\u21920.233), a sustained monotonic rise, with a very high Z-score of 5.30 and a low split improvement ratio of 0.505 indicating meaningful sub-structure. This is the largest cluster and the degradation is persistent, not a single-window blip.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 5%) and internally tight (spread ratio 0.82 vs cluster avg), indicating a coherent new behavior poorly explained by existing centroids.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window after low counts; no migration to a single sibling (similarity to C0 only 0.863). Dwindled toward zero and dispersed.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from ~0.29 to 1.72 (Z=69.68), huge distance-to-centroid std (1.324), lowest split improvement ratio (0.203), and nearest-neighbor similarity dropped to 0.497. Strong, distinctive evidence of two divergent sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window with cohesion history collapsed to 0.000; membership has dispersed rather than migrating to a single sibling (nearest C7 similarity only 0.921). Consistent with retirement.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "RETIRE",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Zero members this window after declining cohesion; empty and not clearly migrating to one sibling (highest similarity C0 0.971 but membership has dwindled to nothing across windows). Dispersed/emptied cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Residuals are sizeable (392 sessions, 11.2%) and internally tight (spread 0.247 vs avg 0.429, ratio 0.58), forming one coherent group poorly explained by any centroid \u2014 consistent with emerging new behavior.",
+    "create_pop_frac": 0.005714285714285714
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion degrading steadily across all 5 windows (0.226->0.295->0.342->0.385->0.445), sustained and monotonic, Z=2.49, large cluster (760), split improvement ratio 0.575 indicating real sub-structure. This is a persistent structural degradation, not a blip.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Zero members this window; despite high cohesion Z from historical values, membership has dwindled to zero. However nearest sibling C13 is also empty \u2014 dispersion rather than migration, and it is currently inactive.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded sharply and persistently (0.515->0.680->0.880) with very high distance std (1.997) and low split ratio 0.233, strongly indicating two distinct sub-groups.",
+    "create_pop_frac": null
+  }
+]

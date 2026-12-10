@@ -1,0 +1,26 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST is the smallest/shrinking cluster (217, lowest cohesion Z=-10.59) and is near-identical in behavior to C11 WORLDPOST (similarity 0.796). Both cover the same international-news behavior; they represent essentially one behavior and should merge.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "C10 PARENTING is the smallest cluster (233) and has extremely high similarity (0.804) to sibling C12 PARENTS; texts are near-identical parenting content. The two represent essentially the same behavior \u2014 merge the shrinking one into C12.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "MERGE",
+    "target_cluster": 14,
+    "merge_with": 13,
+    "reasoning": "Tiny cluster (21 members, smallest), representative texts no longer about weddings \u2014 they're mixed relationship/valentine/fertility content overlapping heavily with sibling C13 DIVORCE (similarity 0.638). Cohesion spike to Z=13.10 reflects sudden identity shift on shrinking membership. Behavior is collapsing into the relationship-adjacent sibling.",
+    "create_pop_frac": null
+  }
+]

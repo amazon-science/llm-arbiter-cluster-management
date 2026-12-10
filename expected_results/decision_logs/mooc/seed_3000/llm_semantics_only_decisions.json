@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 4,
+    "reasoning": "Smallest of three near-identical structured-learning-practice clusters (41 members); 'modules with repetitive practice' is essentially the same behavior as Cluster 4, and it is shrinking into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 1,
+    "reasoning": "Generic 'exploring content with repetitive engagement patterns' (125) is a subset of the larger, more specific Cluster 1; shrinking into the same exploring behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 4,
+    "reasoning": "Nearly identical label to Cluster 4 ('Progressing through structured learning content with repetitive/repeated practice'). Cluster 0 (212) is smaller than Cluster 4 (450), so it is the shrinking sibling collapsing into the same behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Only 1 member this window \u2014 the 'repeating core activities with moderate engagement' behavior has essentially disappeared into other clusters and no longer forms a population.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 1,
+    "reasoning": "Smallest cluster (69) with 'browsing content with frequent check-ins and returns' \u2014 this backtracking/return exploration behavior is essentially Cluster 1's 'exploring with repetitive engagement and backtracking'. It is shrinking into that sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 7,
+    "reasoning": "Smallest cluster (71) describing browse-then-engage, which is essentially the exploring-content-then-engaging behavior captured by cluster 7. It is the shrinking cluster and its intent overlaps with cluster 7's exploration-plus-engagement pattern.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "The residual group is large (337 sessions, 13.9%) and tight (spread ratio 0.84, lower than average cluster spread), indicating one consistent new behavior not covered by the exploration or practice clusters rather than scattered noise.",
+    "create_pop_frac": 0.8512396694214877
+  },
+  {
+    "window": 9,
+    "action": "MERGE",
+    "target_cluster": 7,
+    "merge_with": 1,
+    "reasoning": "Label is essentially synonymous with Cluster 1 ('exploring content with repeated engagement and navigation/backtracking patterns'). It is the smaller of the two exploration clusters and describes the same intent, so it should merge into the larger anchor.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cluster 1 has 0 members this window; the exploring/backtracking behavior it captured is no longer appearing, so it should be retired.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST is a shrinking-ish cluster with negative cohesion Z, and its nearest neighbor WORLDPOST (C11) sits at very high similarity 0.742 \u2014 near-identical labels and world-news content. These represent essentially the same behavior; merge into C11.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "PARENTING is smallest-tier and has very high nearest-neighbor similarity (0.793) to C12 PARENTS; both cover parenting/child topics with overlapping representative texts. The two now represent essentially the same behavior \u2014 merge into sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small shrinking cluster (67 members) whose representative texts are dominated by marriage/wedding content nearly indistinguishable from its nearest neighbor C14 WEDDINGS (similarity 0.632). The divorce behavior is no longer distinct from weddings; the extreme cohesion Z (7.82) on tiny population reflects it collapsing into wedding-adjacent content.",
+    "create_pop_frac": null
+  }
+]

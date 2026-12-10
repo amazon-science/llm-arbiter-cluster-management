@@ -1,0 +1,90 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 2,
+    "reasoning": "Tiny (9) and shrinking, with cohesion exploding (0.416->0.930->1.091) and huge distance std \u2014 members dispersing/degrading. Very high similarity (0.964) to C2, its near-identical sibling behavior. Split ratio 0.287 reflects its collapse, not real sub-structure. Best folded into C2.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded sharply and persistently over the last 5 windows (0.123\u21920.233), a near-doubling that stands out with a Z-score of 5.42 \u2014 clearly outside its own baseline. Combined with the lowest split improvement ratio among large clusters (0.503, meaning strong sub-structure) and the largest membership (1093), this looks like a genuine conflation of two intents rather than a one-window blip. The behavioral label overlaps heavily with siblings C4/C9, suggesting real drift into distinguishable sub-behaviors.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 5% of window) and notably tight (spread 0.392 vs avg 0.520, ratio 0.75), indicating one coherent unexplained behavior rather than scattered noise \u2014 candidate for a new cluster.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window, only a brief 2-window history, and members have not migrated to one sibling (nearest similarity only 0.844). The behavior has stopped occurring \u2014 retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from ~0.25 baseline to 0.757 (Z=25.69), distance std jumped to 0.996 indicating wide dispersion, and split improvement ratio 0.416 shows strong sub-structure. This is a large, sustained break from its own history consistent with two intents being conflated \u2014 actionable split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 7,
+    "merge_with": null,
+    "reasoning": "Extreme, sudden cohesion spike from ~0.25 baseline to 1.593 (Z=55.41, highest in population), huge distance std 1.325, and the lowest split improvement ratio here (0.218) \u2014 strong evidence of two distinct sub-groups now conflated. Sustained-break profile warrants split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window with a flat 0.000 cohesion history and no representative behavior (generic auto-label). The behavior it nominally captured is not occurring and members have not migrated to a specific sibling; retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 13,
+    "reasoning": "Very small (9 members) and near-identical to C13 (similarity 0.999), same distance-to-centroid profile and low split ratio. It represents essentially the same behavior as its much larger sibling; merge into C13.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 14,
+    "merge_with": null,
+    "reasoning": "Residual group of 76 sessions (2.5%) sits far from every centroid with a relatively tight internal spread (ratio 1.55, not scattered noise), suggesting one emerging coherent behavior not captured by any existing cluster.",
+    "create_pop_frac": 0.05
+  },
+  {
+    "window": 8,
+    "action": "RETIRE",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Zero members this window after a cohesion history that flatlined (0.292/0.292) and dwindled. Its nearest neighbor C0 is a distinct large cluster; there is no evidence of one-target migration, rather the behavior has ceased \u2014 retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 11,
+    "action": "RETIRE",
+    "target_cluster": 14,
+    "merge_with": null,
+    "reasoning": "Zero members this window after dwindling; only 3 windows of history. Nearest sibling C7 is healthy and not receiving a clear migration signal \u2014 the behavior appears to have stopped rather than merged, so retire the empty cluster.",
+    "create_pop_frac": null
+  }
+]

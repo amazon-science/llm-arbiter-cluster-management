@@ -1,0 +1,26 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "C9 THE WORLDPOST and C11 WORLDPOST are near-duplicate labels with very high mutual similarity (0.744). Both cover same international/world-news behavior. C11 is smaller (181, the minimum) and C9 is the more established sibling; recommend merging the smaller WORLDPOST into it. Reporting merge on C9 toward C11 given tight similarity and redundant identities.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "C10 PARENTING has very high similarity (0.804) to C12 PARENTS, essentially the same behavior. C10 is the smaller (208) of the pair; its members overlap heavily with parenting/kids content in C12. Merge the smaller into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "MERGE",
+    "target_cluster": 14,
+    "merge_with": 13,
+    "reasoning": "Very small (16 members, shrinking) with a sharp cohesion jump (Z 9.32) from tiny population, low split ratio, and texts overlap heavily with dating/bachelor/relationship content essentially identical to nearest sibling DIVORCE (0.577). Represents same broad relationship behavior; merge into C13.",
+    "create_pop_frac": null
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST describes the same international news/world crises behavior as Cluster 11 WORLDPOST; it is smaller (198) and duplicative \u2014 merge into sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a moderately coherent cluster of general/human-interest and hard-news oddities (silence/mindfulness, Duterte election, Anderson Cooper eye sunburn, Lee Kuan Yew death, battlefield foam, Riley Curry) that don't fit existing topical clusters \u2014 potential general news/oddity behavior emerging.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual texts (smog/fireworks, smart dust camera, event planner, pianist, sleep stages, gravestone heist) are scattered oddities without one coherent story \u2014 but the residual ratio being lower and the volume suggests they don't fit existing clusters; however, they lack a single consistent theme, so this is borderline. Given the mix leans toward quirky science/lifestyle miscellany not covered elsewhere, flag as candidate new behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual texts form a coherent light general-interest/trivia and quirky-lifestyle story (celebrity trivia, hiccup cures, roasting chicken, novelty toys, odd hospital ad) not captured by existing clusters.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 5,
+    "action": "SPLIT",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Members conflate distinct intents: self-help/happiness/mental-health, political news (Scottish referendum), history essays, and COVID mask tips. No single coherent behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "SPLIT",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Grab-bag of unrelated topics\u2014species extinction science, Olympic gymnast, Nora Ephron elegy, landfill tragedy, car rental insurance, wine tasting. No coherent single behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 20,
+    "merge_with": null,
+    "reasoning": "Residual texts span forgiveness, Taiwan election, employment discrimination, earthquakes, store hours, tailgating \u2014 but do not tell one coherent story; however residual ratio is elevated and forms a moderately tight group. Weak signal; leaning against, but flagging as no coherent single new behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Label is DIVORCE but members are about marriage, relationships, engagements \u2014 now describes wedding/relationship behavior; small and shrinking into WEDDINGS.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 21,
+    "merge_with": null,
+    "reasoning": "Residual sessions (5.1%, tighter than average spread) tell a coherent list/ranking 'trivia & listicle' story \u2014 most-expensive things, artists you'd never guess, perfect bracket, previews \u2014 not covered by any current cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "RETIRE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Only 34 members with wholly unrelated texts (music, Britney, euthanasia, brackets) \u2014 no single behavior; the cluster no longer captures a coherent story.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 22,
+    "merge_with": null,
+    "reasoning": "Residuals (5.3%, tighter-than-average spread) tell a mixed but recurring 'general interest / curiosity explainer' story (dreams, grammar, cultural profiles, C. diff) not cleanly captured by any current cluster.",
+    "create_pop_frac": 0.06239460370994941
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 23,
+    "merge_with": null,
+    "reasoning": "Residual texts (almonds facts, why honey doesn't spoil, allergy triggers, FAFSA) lean toward curiosity/explainer trivia and everyday how-things-work content not captured by existing labels; residuals form a relatively tight group at 5.4% of window.",
+    "create_pop_frac": 0.09294320137693632
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 24,
+    "merge_with": null,
+    "reasoning": "Residual sessions (203, tight ratio 1.07) tell a coherent lifestyle-curiosity story \u2014 freeze-drying breast milk, coffee grounds antioxidants, survival bunkers, health explainers \u2014 quirky how-to/science-lifestyle content not captured by existing clusters.",
+    "create_pop_frac": 0.11925042589437819
+  }
+]

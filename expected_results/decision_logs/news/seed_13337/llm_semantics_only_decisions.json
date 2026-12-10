@@ -1,0 +1,58 @@
+[
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "WORLDPOST covers the same international news behavior as Cluster 9 (THE WORLDPOST) \u2014 drug war, Arab Spring, Muslims, ISIS. Redundant duplicate label, shrinking into sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "Parenting content overlaps entirely with Cluster 12 PARENTS (kids, moms, dads, family); shrinking into that sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual texts share a self-help/introspective personal-growth theme (being wrong, getting love, autism parenting mystery, measuring the soul) that no existing cluster covers; moderate coherence suggests emerging behavior worth tracking, though some residuals remain scattered.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual texts share a coherent science/oddity/quirky-discovery news theme (extinction risk study, tiny telescope curing blindness, IUD history, gadgets) not represented by any current cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small cluster (52) whose members are about relationships, marriage, dating rather than divorce specifically; overlaps heavily with WEDDINGS relationship content. Shrinking into cluster 14.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residuals form a relatively tight group (ratio 1.08) spanning back-pain research, music playlists, privatized city hall, Le Pen politics, translation services, and World Cup\u2014but these are actually scattered across existing themes; however given the coherent residual grouping metric, they may represent an emerging cross-topic behavior not covered. Marginal\u2014flagging only weakly.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual texts (odd/unusual human-interest news: pregnancy, meteorite, Pokemon Go fugitives, Black Friday, unplugging) form a coherent quirky lifestyle/weird-news story not covered by existing clusters.",
+    "create_pop_frac": 0.1141396933560477
+  }
+]

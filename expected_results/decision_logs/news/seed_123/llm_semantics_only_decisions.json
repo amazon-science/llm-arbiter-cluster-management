@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residuals are sizable (192) and lower-spread than average, but texts span leadership, military, shopping, spying, pet treats, World Cup \u2014 these actually spread across existing categories; however the residual group forms a tighter-than-average cluster suggesting a coherent general-news/mixed-headline behavior not cleanly captured. Given cohesion ratio, flag as candidate new behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "WORLDPOST is behaviorally identical to cluster 9 THE WORLDPOST \u2014 both international/global news. This one is slightly smaller and duplicative; merge into 9.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual texts (Batman suit, detention center debate, 'whatever' advice, immigration meeting, mood disorder explainer, patriotism polling) are scattered and do not tell one coherent new story \u2014 but residual group is sizeable and tighter than average, and none map cleanly to existing labels. Marginal; flagging as possible emerging quirky/general-interest behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residuals are scattered across topics (meditation, train crash, tech, abdication, fitness, cookies) and do not tell one coherent new story \u2014 actually spread ratio only slightly above average and content unrelated, so no genuine new behavior; leaning NO new cluster. However flagged as residual noise, not coherent \u2014 do not create.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual sessions are a notable share (4.2%) but texts are scattered across music, world events, sleep science, Brexit, back pain, and art \u2014 they do not tell one coherent new story, so no strong single new behavior. However the tight-ish spread suggests general trending/miscellaneous news; insufficiently coherent \u2014 leaning NO new cluster. Keeping conservative: residuals lack one clear theme.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "SPLIT",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Members are incoherent \u2014 mixing inspiration/vulnerability essays, wildlife news, medical drug trials, and coffee taste tests. No single behavior; conflated intents.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 20,
+    "merge_with": null,
+    "reasoning": "Residuals form a relatively tight group (ratio 1.07) but texts span music, earthquakes, cancer trials, elections, diet, tailgating \u2014 however these read as general news/features not covered cleanly; the residual cohesion suggests an emerging mixed-topic feed behavior worth creating.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 21,
+    "merge_with": null,
+    "reasoning": "Residuals form a tight group (ratio 1.07) of lifestyle/human-interest pieces\u2014celebrity duets, 3-D printed organs, staying warm, adoption tax tips, skiing how-tos\u2014a coherent trending 'lifestyle curiosity' behavior not captured by existing clusters.",
+    "create_pop_frac": 0.06239460370994941
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 22,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a sizable group but are topically varied (music auction, hijacking, education, loans, HIV, sports contract) \u2014 they do not tell one coherent new story, so no CREATE justified.",
+    "create_pop_frac": 0.10221465076660988
+  }
+]

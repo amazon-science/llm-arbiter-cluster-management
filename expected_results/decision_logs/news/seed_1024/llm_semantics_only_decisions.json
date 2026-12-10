@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST and WORLDPOST (11) now describe the same international news behavior \u2014 European politics, Ukraine, ISIS. This cluster is the smaller and should merge into 11.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual texts consistently describe science/tech/discovery topics (bioprinting, brain physiology, gut bacteria, aviation investigations) plus some general trivia \u2014 a science & technology behavior not covered by any current cluster, though somewhat mixed.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Members tell no single story \u2014 Jungian polarity, self-help, geopolitics (South China Sea), GPS musings, dog rehab. Generic label reflects incoherent mixed intents; already a grab-bag.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual sessions are elevated (206, 5.3%) but texts span TV specials, Iceland politics, medical internship, Zimbabwe aid, health conditions, and capers \u2014 no single coherent new story; do not create.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residuals form a moderately tight group (ratio 1.08) but texts span gardening, monuments, harassment, Brexit, guns, sports \u2014 not one coherent new story. However count is modest at 4.8%. On balance no single new behavior; declining to create.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 19,
+    "merge_with": null,
+    "reasoning": "Residual texts form a coherent health-symptom/medical-curiosity story (cold feet, deadly headaches) mixed with obituaries and general news; the recurring 'what does X symptom feel like' health-explainer theme is a distinct new behavior not covered by WELLNESS's weight-loss focus.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 20,
+    "merge_with": null,
+    "reasoning": "Residuals (182, 4.5%, tight ratio 1.08) span celebrity, euro bailout, StoryCorps, volcano, FDA drug, kitchen myths \u2014 but these are actually scattered general-news snippets that no cluster cleanly explains; forming a coherent-enough new mixed-news behavior worth tracking.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 21,
+    "merge_with": null,
+    "reasoning": "Residual texts consistently cover personal finance and money topics \u2014 student loans, credit card fees, pet cost decisions, wine/consumer spending \u2014 a coherent MONEY behavior no current cluster captures.",
+    "create_pop_frac": 0.08605851979345955
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 22,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a relatively tight group (ratio 1.07) of lifestyle/explainer-style content (music release, healthcare comparison, foot health, roaming charges, blueberry science, World Cup soccer popularity) that reads as light general-interest explainer content not cleanly covered by existing labels.",
+    "create_pop_frac": 0.11754684838160136
+  }
+]

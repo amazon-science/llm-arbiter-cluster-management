@@ -1,0 +1,42 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dropped to 0 this window with no evidence of migration into one specific sibling; dispersed to zero over the window. Retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded to 0.764 (Z 11.39, far above all others) with massive distance std (0.771) and the lowest split improvement ratio (0.445), strongly indicating two distinct sub-groups. Large member count (525) makes this a meaningful, decisive structural shift.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion steadily rising over multiple windows (0.27->0.45), high Z=3.27, and lowest split improvement ratio (0.555) indicating strong sub-structure. Sustained degradation supports split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded persistently and sharply over 5 windows (0.389->0.688), high Z (2.43), large centroid std (0.455), split ratio 0.771 \u2014 consistent with emerging sub-structure.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Zero members this window, dispersed rather than migrating to a single sibling (nearest similarity only 0.845). Membership has dwindled to nothing.",
+    "create_pop_frac": null
+  }
+]

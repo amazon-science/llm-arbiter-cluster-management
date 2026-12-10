@@ -1,0 +1,58 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 0,
+    "merge_with": 4,
+    "reasoning": "Label 'Progressing through structured learning content with repetitive practice' is essentially identical to Cluster 4 ('...repeated practice') and Cluster 3 ('...modules with repetitive practice'). Cluster 0 (114) is smaller than Cluster 4 (160) and describes the same structured-learning-with-practice behavior; merge into the larger sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 3,
+    "merge_with": 4,
+    "reasoning": "Smallest cluster (41), label 'structured learning modules with repetitive practice' is a near-verbatim match to Cluster 4; shrinking into the same structured-practice behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 5,
+    "merge_with": 1,
+    "reasoning": "'Exploring content with repetitive engagement patterns' is a subset/duplicate of Cluster 1's 'exploring content with repetitive engagement and backtracking'; smaller (125) and shrinking into that broader exploration cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Collapsed to a single member \u2014 the 'repeating core activities with moderate session engagement' behavior has essentially stopped appearing this window.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "MERGE",
+    "target_cluster": 1,
+    "merge_with": 7,
+    "reasoning": "Nearly identical behavioral identity to Cluster 7 \u2014 both describe exploring content with repeated engagement and navigation/backtracking. Cluster 1 is smaller (352 vs 565), consistent with shrinking into its sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 2,
+    "merge_with": 7,
+    "reasoning": "Small cluster (75 members) whose 'browsing content with check-ins and returns' behavior is essentially a subset of Cluster 7's 'exploring content with repeated engagement and navigation patterns'. Being the smallest cluster, it appears to be shrinking into the much larger sibling that captures the same browse-and-return exploration behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "326 residual sessions (13.5%) form a relatively tight group (spread ratio 0.83 vs cluster avg), indicating one consistent new behavior none of the four current labels cover.",
+    "create_pop_frac": 0.8512396694214877
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dwindled to 0 this window with cohesion history showing dispersion (rising to ~1.06). No single sibling absorbing it (similarity to C2 only 0.954, no migration evidence). Empty and dispersed over multiple windows.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has climbed steadily over the last 5 windows (0.123\u21920.232), a sustained degradation not a blip, with a high Z-score (5.29) and a low split improvement ratio (0.506) indicating real sub-structure. Largest cluster too, so a split is warranted.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Membership has fallen to zero with only a short history and no evidence of migration to a single similar sibling (nearest sim only 0.845). Dispersed and empty, consistent with retirement.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 5,
+    "merge_with": null,
+    "reasoning": "Cohesion jumped from 0.387 to 1.971 (Z=37.46), far beyond any sibling, with very low split improvement ratio (0.175) and high distance std (1.293) indicating strong internal sub-structure. Though a single-window spike, the magnitude plus the exceptionally low split ratio signals two distinct sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Sustained monotonic cohesion degradation (0.128->0.426) with high Z 3.17 AND the lowest split improvement ratio (0.386), strongly indicating two distinct sub-groups now within the cluster. Persistent, not a blip.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Zero members this window; cohesion history frozen (0.452 repeated) with no arrivals. Dwindled to zero over windows without a clear single-sibling migration target.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Zero members, cohesion history dropped and frozen at 0.231; no active population. Dispersed rather than migrating to a single sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 12,
+    "merge_with": null,
+    "reasoning": "Zero members, minimal frozen history (0.285 twice). Inactive cluster with no population.",
+    "create_pop_frac": null
+  }
+]

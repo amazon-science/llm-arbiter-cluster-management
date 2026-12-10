@@ -1,0 +1,74 @@
+[
+  {
+    "window": 3,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent uplifting/human-interest 'good news' story (hidden hearts, Snowden's letter, organ transplant advances, milestone obituaries, anniversary tributes) not captured by any existing cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "WORLDPOST describes the same international-news behavior as cluster 9 THE WORLDPOST (Gaza, Greece, Afghanistan, Iran) and is the smaller/shrinking of the two.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS covers the same parenting/children behavior as cluster 10 PARENTING (emotional parenting moments, kids, pregnancy) and is the smaller of the two.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a moderately coherent group of reflective self-improvement/meaning/leadership and quirky science-curiosity essays not clearly captured by any existing cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual sessions include mindfulness/vibration, migrant quota votes, stubbed toe medical, emperor abdication, stretching for back pain, doping ban \u2014 these are unrelated and scattered, NOT one coherent story, so no CREATE justified.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small cluster now covers marriage/relationship/infidelity content indistinguishable from weddings themes; drifting away from 'divorce' into relationship territory overlapping with weddings.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent story around celebrity/pop-culture and entertainment-adjacent human-interest news (Bollywood centenary, Bieber feud, Paltrow, Kentucky Derby, dog remedy) not cleanly captured; 186 residuals with tighter-than-average spread suggest an emerging light entertainment/trivia behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 19,
+    "merge_with": null,
+    "reasoning": "Residual sessions cohere around European political/civic events and economic-lifestyle explainers (Brexit court ruling, Italian referendum, olive tree/Mediterranean, student tax, smoking study, grilling) \u2014 a distinguishable cluster of European-focused news and practical explainers not captured by existing labels.",
+    "create_pop_frac": 0.06408094435075885
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 20,
+    "merge_with": null,
+    "reasoning": "Residual texts cluster around education/knowledge and personal-cost topics \u2014 student loan debt, value of college degree, archaeology discovery, migraine study \u2014 a coherent education/higher-learning-and-costs story not covered by existing clusters.",
+    "create_pop_frac": 0.1260647359454855
+  }
+]

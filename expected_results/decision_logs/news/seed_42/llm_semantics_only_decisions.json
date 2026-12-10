@@ -1,0 +1,90 @@
+[
+  {
+    "window": 2,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent hard-news headline story (corporate breaches, recalls, court rulings, brief factual news blurbs) not well captured by existing topical clusters.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "International/world news content is essentially identical to Cluster 11 WORLDPOST; this smaller cluster should merge into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residuals are a moderately-sized tight group but texts are topically scattered (French work culture, helicopter crash, EU tax, WWI history, insurance, Hanukkah cookies) \u2014 they do not tell ONE coherent new story, so no CREATE.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a moderately tight group but tell mixed stories (attractiveness science, geopolitics, pollution studies, food science) \u2014 however the recurring 'interesting science/explainer' texts (honey spoilage, atherosclerosis study, attractiveness study) suggest an emerging popular-science/curiosity behavior not covered by existing clusters.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 5,
+    "action": "RETIRE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Members are unrelated fragments (attractiveness study, veterans, sleep, grilling, Kenya land) with no single behavioral identity \u2014 cluster no longer captures any coherent behavior.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual texts cohere around science/tech and quirky-innovation stories (nanomachines, inkjet-printed eye cells, 3D printing, offbeat human-interest) not covered by existing labels; forms a reasonably tight group (ratio 1.08) suggesting a new SCIENCE/TECH behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small and shrinking; content is about marriage, relationships, and being 'the one' \u2014 essentially the same behavior as WEDDINGS cluster 14 rather than divorce.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 19,
+    "merge_with": null,
+    "reasoning": "Residuals (176, forming a relatively tight group) are general news/obituary/current-event snippets \u2014 musician death, Emperor Akihito, marijuana legalization, settlements, rifles, marathon \u2014 coherent as broad news-brief behavior not cleanly owned by any topical cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 20,
+    "merge_with": null,
+    "reasoning": "Residuals form a moderately tight group of quirky general-interest/oddity news (spring traditions, tanker hijack, homework ban, right-to-disconnect, mushroom study, turkey cooking) not covered by existing labels.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 10,
+    "action": "CREATE",
+    "target_cluster": 21,
+    "merge_with": null,
+    "reasoning": "Residual texts cluster around health/science and general news (stool transplants, West Nile, chia seeds, IRS audits, Iran payment) \u2014 a coherent science/health-explainer behavior not well covered by existing clusters.",
+    "create_pop_frac": 0.09122203098106713
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 22,
+    "merge_with": null,
+    "reasoning": "Residual texts cohere around health/medical and lifestyle human-interest stories (euthanasia, infertility, baldness, sleep talking) mixed with news \u2014 but the tighter medical/health-personal-condition thread suggests an emerging behavior not cleanly covered by existing clusters.",
+    "create_pop_frac": 0.10732538330494037
+  }
+]

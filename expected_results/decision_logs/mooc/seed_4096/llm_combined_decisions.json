@@ -1,0 +1,42 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Members dropped to 0 this window with no migration signal to a single sibling (nearest C6 similar but C6 is not absorbing a visible influx and remains distinct). Behavior appears to have stopped occurring; dispersed to zero warrants retire over merge.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from 0.326 to 0.827 (Z=12.65, far above all others), huge distance std (0.803), and lowest split ratio in population (0.413) indicating strong sub-structure. This is a large, dramatic, one-directional degradation with clear separable sub-groups \u2014 the 'browse then engage' description plausibly conflates two intents. Warrants split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion degraded sharply and persistently (0.393->0.657, rising distance = worsening) with very large std (0.429), the highest dispersion of any cluster. This indicates members separating into sub-groups within a structured-learning label. Sustained multi-window drift warrants split.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Highest cohesion Z (3.53) with steady monotonic worsening (0.281->0.579) and lowest split improvement ratio (0.473), strongly indicating genuine sub-structure. Sustained trend, not a blip; two intents likely conflated.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Zero members this window after prior activity; behavior no longer occurring. Its intent (structured learning practice) is redundantly covered by C0/C12 siblings, and members have dispersed rather than migrated to one specific sibling. Behavior has stopped.",
+    "create_pop_frac": null
+  }
+]

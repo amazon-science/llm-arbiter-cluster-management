@@ -1,0 +1,66 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST covers international news (Brussels, Germany, Nigeria, North Korea) identical to WORLDPOST cluster 11; behaviorally the same and smaller, should merge.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS content (new moms, dads, motherhood) is essentially the same behavior as PARENTING cluster 10 and is smaller; should merge into it.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residuals are scattered across unrelated topics (acceptance, cyclone, schizophrenia, China law, running form, wine appellation) and do not tell one coherent new story; ratio 1.09 is low but texts are thematically diverse \u2014 insufficient for CREATE. Prefer NO_ACTION.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Members are about relationships, marriage, in-laws, love \u2014 no longer divorce-specific. Behavior overlaps with WEDDINGS/relationships and cluster is small (59), shrinking into cluster 14.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual sessions are elevated but the representative texts (dog dominance, Drake chart debut, Hong Kong marriage, video streaming energy, tear gas health, sports lifestyle) do not tell one coherent new story \u2014 scattered rather than a single emerging behavior. However spread ratio and coherence do not support a clean new cluster; leaving as no coherent CREATE.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "SPLIT",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Members span unrelated intents \u2014 HIV/AIDS policy, music interviews, personal reflection, colonial history, airplane washing. No single behavior; a generic catch-all conflating multiple distinct topics.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual texts (Cosby, quantum satellite, foot neuroma, hijacked tanker, cochlea hearing aids, digital skiing) are diverse topically but the ratio 1.08 suggests one loosely tight group of general-interest/science-tech-oddity content not captured by existing labels; sizeable at 5.1% warranting a new cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 19,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent light entertainment/pop-culture-oddity story (Nelly song, Riley Curry Nae Nae, King Tut mask repair, Santa gout, IBD facts, beatboxing tutorial) \u2014 quirky viral/novelty news not captured by the serious ENTERTAINMENT or WELLNESS clusters.",
+    "create_pop_frac": 0.06070826306913996
+  }
+]

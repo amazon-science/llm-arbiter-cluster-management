@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 2,
+    "reasoning": "Tiny cluster (9 members) with cohesion collapsing badly (0.416->0.930->1.091) \u2014 members dispersing far from centroid. Very high similarity (0.964) to sibling C2 which shares essentially the same behavior. Split ratio 0.287 reflects the internal blowup, not a healthy two-behavior split. Members appear to be migrating into a near-identical sibling; merge into C2.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily and sharply over the last 5 windows (0.123\u21920.232), a nearly 2x rise that is sustained not a blip, and the Z-score of 5.39 is extreme relative to this population. Its split improvement ratio of 0.505 is the lowest of any large cluster, indicating substantial internal sub-structure. As the largest cluster (1093 members) with a label already blending two ideas ('comparison and revisits'), this looks like two intents being conflated. The persistent, monotonic degradation plus strong sub-cluster signal warrants a SPLIT.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 5% of window) and tight (internal spread 0.391 vs avg 0.514, ratio 0.76) \u2014 a coherent single group rather than scattered noise, poorly explained by any current centroid. This signals one consistent new behavior emerging that no existing cluster captures.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window and a placeholder label ('Cluster_10') with only two brief history entries. No live behavior present; it is not migrating into a sibling but simply empty. Retire the defunct cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from a stable ~0.20 baseline to 1.618 (Z=66.1), by far the largest and most anomalous jump in the population, with huge distance-to-centroid std (1.344). Split improvement ratio 0.197 is the lowest here, indicating strong sub-structure \u2014 members separate into tight sub-groups. This is a genuine, dramatic dispersion signal that the single 'focused item consideration' identity no longer holds; two behaviors are being conflated.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window with cohesion history flat at 0.000 \u2014 the behavior it captured is no longer occurring and members have dispersed rather than migrated to one sibling. Empty cluster should be retired.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Residuals are sizeable (396 sessions, 11.3% of window) and form one tight group (internal spread 0.274 vs avg 0.469, ratio 0.58), indicating a coherent new behavior poorly explained by any existing centroid rather than scattered noise. Warrants a new cluster.",
+    "create_pop_frac": 0.009523809523809525
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Zero members this window. Nearest is C13 which is also empty (0 members), so members did not migrate into a specific live sibling \u2014 the behavior has ceased. Retire rather than merge.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 13,
+    "merge_with": null,
+    "reasoning": "Empty (0 members) with zero cohesion history; nearest neighbor C9 is also empty. No live behavior and no live sibling to merge into \u2014 the behavior is gone.",
+    "create_pop_frac": null
+  }
+]

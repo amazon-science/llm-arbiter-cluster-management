@@ -1,0 +1,26 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "Very low cohesion Z (-7.42), smaller/shrinking membership (210), and near-identical sibling C11 WORLDPOST at 0.772 similarity. Both represent essentially the same international-news behavior; C9 texts overlap heavily with C11. Merge shrinking cluster into C11.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 10,
+    "merge_with": 12,
+    "reasoning": "PARENTING has very high similarity (0.815) to sibling C12 PARENTS \u2014 essentially the same behavior. Texts overlap heavily (parenting teens, pregnancy). Recommend merging with C12.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Smallest cluster (82, shrinking region), and its representative texts are overwhelmingly about marriage, dating, weddings and spouses rather than divorce \u2014 the behavior overlaps heavily with WEDDINGS (nearest at 0.625). Content has drifted into the sibling's territory; merge into WEDDINGS.",
+    "create_pop_frac": null
+  }
+]

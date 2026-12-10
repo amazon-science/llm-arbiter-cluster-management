@@ -1,0 +1,90 @@
+[
+  {
+    "window": 4,
+    "action": "RETIRE",
+    "target_cluster": 8,
+    "merge_with": null,
+    "reasoning": "Zero members this window after previously populated; membership dwindled to nothing with no evidence of migration into a single sibling. Retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 5,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded monotonically and sharply across all 5 windows (0.224\u21920.416), a sustained ~2x deterioration with high Z (2.84) and the lowest split improvement ratio (0.599) indicating real sub-structure. This is not a one-window blip.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (174 sessions, 5.5%) with a spread ratio of 1.81 indicating a reasonably coherent group poorly explained by any centroid \u2014 candidate new behavior.",
+    "create_pop_frac": 0.33192389006342493
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Zero members this window with dispersed low similarity to nearest (0.846); dwindled to empty, no migration target. Retire.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Cohesion jumped from ~0.28 to 0.603 (Z=10.48), largest in population, with high distance std (0.661) and low split improvement ratio (0.538) indicating strong emerging sub-structure. Sustained-enough with lowest split ratio suggests two distinct sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 9,
+    "merge_with": null,
+    "reasoning": "Cohesion nearly doubled to 0.618 (Z=8.12), high distance std (0.664) and low split improvement ratio (0.552) indicate emerging sub-structure. Paired with C1 pattern, strong evidence of internal divergence.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members with dispersed history and low similarity to nearest cluster; dwindled to empty.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "SPLIT",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Cohesion rising steadily and persistently (0.27->0.43) with high Z (3.19) and lowest split improvement ratio (0.593), indicating meaningful and sustained emergence of distinct sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 13,
+    "reasoning": "Perfect 1.000 similarity with C13, nearly identical cohesion and structure; the two are effectively duplicates and should merge.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 9,
+    "action": "SPLIT",
+    "target_cluster": 3,
+    "merge_with": null,
+    "reasoning": "Cohesion has risen steadily and sharply (0.39->0.69) with Z=2.53 and very high distance std (0.448), lowest split ratio group; sustained degradation consistent with two sub-groups.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 4,
+    "merge_with": null,
+    "reasoning": "Members dwindled to zero this window with dispersion, nearest sibling similarity only 0.850 (no clear migration target). Consistent with retirement.",
+    "create_pop_frac": null
+  }
+]

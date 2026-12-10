@@ -1,0 +1,74 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 11,
+    "merge_with": 9,
+    "reasoning": "WORLDPOST covers the same international/geopolitics behavior as THE WORLDPOST (cluster 9) \u2014 Russia, South China Sea, Israel, NATO. Duplicate behavioral identity; merge into 9.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 3,
+    "action": "MERGE",
+    "target_cluster": 12,
+    "merge_with": 10,
+    "reasoning": "PARENTS content (parenting humor, pregnancy, mom life, kids) now essentially the same behavior as PARENTING cluster 10; it is the smaller cluster and should merge into 10.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual texts (jet lag science, Sumatran rhino extinction, melanoma drug trials, flipped classroom, mushroom veterinary study, wine sulfites) share a science/research-explainer intent not captured by any existing cluster, forming a relatively tight new group.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 5,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual texts span music festivals, Brexit, scalp conditions, egg-boiling, Akihito abdication \u2014 but they do not tell one coherent single new story; they are scattered. Prefer no create... but residual ratio is not tight enough to justify a coherent new behavior.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 17,
+    "merge_with": null,
+    "reasoning": "Residual sessions form a coherent group of general-interest 'odd/notable news & self-improvement' stories (personal reviews, viral incidents, COVID explainers, Nobel prize, Federer win) not well covered by any specific cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 7,
+    "action": "CREATE",
+    "target_cluster": 18,
+    "merge_with": null,
+    "reasoning": "Residual sessions (168, tight ratio 1.08) tell a coherent lightweight human-interest/trending-curiosity story \u2014 Star Wars trivia, twins born, Olympic swimming, skin tips \u2014 not covered by any existing serious-topic cluster.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 19,
+    "merge_with": null,
+    "reasoning": "Residuals (Grammy nominations, euthanasia law, gym curls, LGBT rights, VR medicine, UFC) are somewhat scattered but the residual group is moderately tight (ratio 1.07) and not well covered by existing labels; a diverse-topics/mixed emerging behavior warrants a new cluster candidate.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 20,
+    "merge_with": null,
+    "reasoning": "Residual sessions tell a coherent science/health-and-body story \u2014 nanomachines, artificial meteor showers, virus research, skin care, wine linguistics \u2014 not captured by existing labels; forms a relatively tight group (ratio 1.07).",
+    "create_pop_frac": 0.0387858347386172
+  },
+  {
+    "window": 11,
+    "action": "CREATE",
+    "target_cluster": 21,
+    "merge_with": null,
+    "reasoning": "Residual sessions (193, tight ratio) span Brexit politics, test prep, lottery, investing, drug trials, soccer \u2014 these are actually diverse but resemble general news/miscellaneous that fit no cluster; the residual texts overlap heavily with Cluster 20's grab-bag content suggesting an emerging poorly-covered mixed-news behavior warrants a new cluster.",
+    "create_pop_frac": 0.1141396933560477
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 8,
+    "merge_with": 2,
+    "reasoning": "Tiny cluster (9) with cohesion exploding from 0.416 to 1.091 (dispersing badly, worst distance-to-centroid in window) and lowest split ratio (0.287). It is very similar to C2 (0.964) which shares the same 'repetitive browsing with revisits/comparisons' behavior. Shrinking and dispersing while a highly-similar sibling exists \u2014 merge into C2.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 4,
+    "action": "SPLIT",
+    "target_cluster": 0,
+    "merge_with": null,
+    "reasoning": "Cohesion has degraded steadily and dramatically over the last 5 windows (0.123\u21920.232, nearly doubling), Z-score is a very high 5.38, and split improvement ratio of 0.505 indicates strong sub-structure. This is the largest cluster (1090 members) and its sustained, monotonic cohesion loss combined with sub-cluster evidence suggests two distinct behaviors are now conflated. This is a real structural shift, not noise.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "CREATE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Residual group is sizeable (100 sessions, 5% of window) and notably tight (internal spread 0.391 vs 0.518 avg, ratio 0.75), indicating one coherent behavior poorly explained by any current centroid rather than scattered noise. Warrants a new cluster.",
+    "create_pop_frac": 0.33222591362126247
+  },
+  {
+    "window": 6,
+    "action": "RETIRE",
+    "target_cluster": 10,
+    "merge_with": null,
+    "reasoning": "Empty this window (0 members) with only a brief two-window history and no sibling migration pattern \u2014 the behavior it nominally held is not occurring. Placeholder cluster with no active population.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "SPLIT",
+    "target_cluster": 5,
+    "merge_with": null,
+    "reasoning": "Cohesion exploded from stable ~0.30 baseline to 1.958 (Z=43.6), a massive break far beyond the modest window-wide drift affecting others. Distance-to-centroid mean=1.958 with std=1.29 shows members spraying apart, and split improvement ratio 0.176 indicates strong sub-structure. This is a genuine, sharp degradation suggesting conflated intents now sit in one cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "RETIRE",
+    "target_cluster": 11,
+    "merge_with": null,
+    "reasoning": "Zero members this window with cohesion history collapsed to 0.000 \u2014 the behavior it captured is no longer occurring and members haven't concentrated into one sibling. Retire the empty cluster.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 7,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 4,
+    "reasoning": "Small (28 members) cluster with a near-identical label and very high similarity (0.983) to C4 'Focused browsing with repeated item comparisons'. C9 is the smaller sibling of a duplicate-behavior pair; its members represent essentially the same behavior as the much larger C4. Merge into C4.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 10,
+    "action": "RETIRE",
+    "target_cluster": 1,
+    "merge_with": null,
+    "reasoning": "Members have dwindled to 0 this window. Its behavior nearly duplicates C5's label, but with zero members and no clear migration target evidence beyond generic similarity, the behavior has ceased. Retire the empty cluster.",
+    "create_pop_frac": null
+  }
+]

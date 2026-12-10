@@ -1,0 +1,10 @@
+[
+  {
+    "window": 4,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST is near-duplicate of C11 WORLDPOST (similarity 0.733, highest cross-cluster pair besides parenting). Both cover international news; C11 is the smaller/shrinking sibling. Given the label duplication and high similarity, merge these overlapping world-news clusters. Report on C9 with merge_with C11.",
+    "create_pop_frac": null
+  }
+]

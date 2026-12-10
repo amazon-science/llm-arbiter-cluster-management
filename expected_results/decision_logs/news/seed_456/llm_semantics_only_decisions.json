@@ -1,0 +1,42 @@
+[
+  {
+    "window": 2,
+    "action": "MERGE",
+    "target_cluster": 9,
+    "merge_with": 11,
+    "reasoning": "THE WORLDPOST is behaviorally identical to WORLDPOST (Cluster 11) \u2014 both cover international/world news. Merging into the sibling.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 6,
+    "action": "MERGE",
+    "target_cluster": 13,
+    "merge_with": 14,
+    "reasoning": "Small (68) and shrinking; members now largely about marriage fears, advice, and relationships rather than divorce specifically \u2014 overlaps heavily with WEDDINGS.",
+    "create_pop_frac": null
+  },
+  {
+    "window": 8,
+    "action": "CREATE",
+    "target_cluster": 15,
+    "merge_with": null,
+    "reasoning": "Residual texts share a coherent uplifting 'good news / feel-good / positive lifestyle' theme (self-esteem via good deeds, reverence, organ donation opt-out, poodle rescued, yoga culture) not captured by existing clusters; residual group is sizable (5.9%) and relatively tight.",
+    "create_pop_frac": 0.0
+  },
+  {
+    "window": 9,
+    "action": "CREATE",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Residual texts are somewhat varied (music collaboration, dinosaur discovery, finance, wine, infections), forming a moderately tight group; ratio 1.09 suggests one loose emergent group of niche interest/lifestyle-science content not cleanly covered by existing clusters.",
+    "create_pop_frac": 0.05564924114671164
+  },
+  {
+    "window": 10,
+    "action": "SPLIT",
+    "target_cluster": 16,
+    "merge_with": null,
+    "reasoning": "Members span unrelated topics \u2014 shipwrecks, pregnancy, album reviews, credit cards, celebrity deaths, animal news \u2014 with no single behavioral story; conflates multiple intents.",
+    "create_pop_frac": null
+  }
+]
