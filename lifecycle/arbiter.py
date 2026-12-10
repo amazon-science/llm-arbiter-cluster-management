@@ -3,7 +3,8 @@ LLM Arbiter — the method. An LLM reads a whole-population cluster report each 
 in place and without thresholds, whether each cluster needs SPLIT / MERGE / RETIRE / CREATE or
 NO_ACTION. Approved actions are then executed deterministically on the ClusterRegistry.
 
-Variants controlled by `mode` (they differ ONLY in which signal channel the report shows):
+Variants controlled by `mode`. Each has its own prompt template in prompts/ and differs in which
+signal channel the report shows:
 - "combined":       statistical health signals + semantic context (labels; member texts where the
                     dataset has them)
 - "stats_only":     statistical signals only (no labels, no member texts)

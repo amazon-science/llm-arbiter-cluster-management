@@ -54,8 +54,8 @@ For every active cluster, in the same fixed order:
   distance-to-centroid) are not shown.
 - **combined**: both the numeric and the semantic fields.
 
-Member and residual texts are available only on News, where each session is an article
-headline. On MOOC and YooChoose the semantic channel is the cluster labels alone, so the
+Member and residual texts are available only on News, where each item is a news article
+(its headline followed by its short description). On MOOC and YooChoose the semantic channel is the cluster labels alone, so the
 "Representative ... texts" lines are absent there in every mode.
 
 The channel used on a dataset is fixed a priori by the richness policy (see

@@ -25,8 +25,11 @@ robustness studies (label-causality ablation, same-numeric-feature learned arbit
 trigger upper bounds, signal parity). Data preparation, drift injection and the five baselines
 reproduce exactly with no LLM calls. The arbiter's decisions from the paper's main experiment
 ship in `expected_results/decision_logs/` (all 135 runs, with the LLM's reasoning for each
-decision), so the paper's LLM tables can be regenerated exactly without any LLM calls (see
-[Quick start](#quick-start)). New LLM runs cost about 1,350 calls for the main grid, about 1,200
+decision), so the main experiment's LLM tables can be regenerated without any LLM calls (see
+[Quick start](#quick-start) and [Known differences](#known-differences-and-caveats)). The two
+robustness studies that call the LLM (label ablation, signal parity) ship their per-seed metrics
+only, not decision logs, so they can be compared with the paper's values but re-deriving them
+needs new LLM runs. New LLM runs cost about 1,350 calls for the main grid, about 1,200
 for the label ablation and about 600 for signal parity. A hosted model can change individual
 decisions, so new runs are compared by mean and confidence interval, not exactly (see
 [below](#what-to-expect-from-the-llm-runs)). The paper's per-seed metrics, aggregate tables and
@@ -44,8 +47,10 @@ checksums of all three.
 
 ## What the experiment does
 
-Each dataset is a stream of sessions (or articles) split into 12 time windows. An initial K-means
-model is fit on window 0. For each of 15 seeds we inject 7 ground-truth lifecycle events
+Each dataset is a stream of sessions (or articles) split into 12 time windows. An initial cluster
+model is built before the stream starts: a K-means fit on window 0 for MOOC and YooChoose, and
+category-anchored centroids for News (see [Known differences](#known-differences-and-caveats)).
+For each of 15 seeds we inject 7 ground-truth lifecycle events
 (2 SPLIT, 2 MERGE, 2 RETIRE, 1 CREATE). Clusters with no event are NO_ACTION controls. Each
 method then processes the windows in order and decides when and how to change the cluster
 structure:
@@ -169,7 +174,9 @@ and x86-64 Linux:
 * On the paper's decision logs (`expected_results/decision_logs/`, installed with
   `load_paper_decision_logs.py`), every log re-scores to the paper's per-seed metrics, and
   `04_analyze.py` and `05_window_tolerance.py` regenerate the main table, the focal significance
-  tests, the per-action table, the cost table and the window-tolerance table exactly.
+  tests, the per-action table and the window-tolerance table exactly. The loader copies
+  `llm_calls`, silhouette and elapsed time from the paper's per-seed rows instead of recomputing
+  them, so the cost table matches by construction rather than as an independent check.
 
 ## What to expect from the LLM runs
 
@@ -206,9 +213,11 @@ Paper means (F1, 15 seeds), from `expected_results/`:
   0.681. The paper reports 0.695, which was measured on an earlier draft of the label set. The
   policy picks the same mode either way (both are above 0.6), and any threshold strictly
   between 0.50 and 0.681 selects the same modes. MOOC (0.495) and YooChoose (0.17) reproduce.
-* **Non-focal Wilcoxon p-values.** Current SciPy computes the exact distribution for these
-  15-seed, all-positive comparisons (p = 1/2¹⁵ ≈ 3.1e-5), where the paper's run used the normal
-  approximation (≈ 3e-4). The three focal p-values reported in the paper reproduce exactly.
+* **Non-focal Wilcoxon p-values.** Five non-focal comparisons in `significance.csv` (15 seeds,
+  every seed in favour of the LLM, tied differences) were computed with the normal approximation
+  (p ≈ 3e-4). Depending on the SciPy version, the same test can use the exact distribution
+  instead (p = 1/2¹⁵ ≈ 3.1e-5), and `07_compare_to_paper.py` then marks the significance table
+  `DIFFERS`. The paper reports only the three focal p-values, and those reproduce exactly.
 * **Label-ablation shuffles.** The original study seeded its shuffle from Python's
   per-process-randomized `hash()`, so its exact permutations cannot be regenerated. This version
   uses a stable seed. Expect the shuffled condition to match the paper in direction, not per seed.
@@ -217,8 +226,8 @@ Paper means (F1, 15 seeds), from `expected_results/`:
 * **Anthropic API backend.** Provided for convenience. The paper's runs used the same model via
   Amazon Bedrock, and parity between the two endpoints has not been measured.
 
-The paper's wording differs from the code on four details. The code is kept exactly as it
-produced the paper, so these items describe what ran:
+The paper's text differs from the code and the shipped results on the points below. The code is
+kept exactly as it produced the paper, so each item describes what ran:
 
 * **Semantic channel.** The paper describes the semantic channel as labels plus representative
   member texts. Only News has member texts (the article text). MOOC and YooChoose sessions have
@@ -236,12 +245,72 @@ produced the paper, so these items describe what ran:
   where the clusters are the news categories, each initial centroid is the mean embedding of its
   category over all windows. The two split parents are anchored on one of their frozen sub-halves
   instead. MOOC and YooChoose are fit on window 0 as described.
+* **Channel prompts.** The paper describes the stats-only and semantics-only prompts as the
+  combined prompt with a different report and a one-line preamble. They are separately worded
+  templates (`prompts/arbiter_stats_only.txt`, `prompts/arbiter_semantics_only.txt`). All three
+  share the action set and the output format, but the two single-channel prompts have their own
+  report heading, reasoning guidance and judgment principles, and no Context section.
+* **Membership in the report.** The paper lists a membership trend among the report's signals.
+  The report shows each cluster's current member count only. `scripts/robustness/signal_parity.py`
+  is the variant that adds the member counts of the last five windows.
+* **Appendix example.** The worked report and decisions in the appendix (MOOC, seed 42,
+  window 6) come from an earlier run, not from the run in `expected_results/`. In the shipped log
+  for that seed, cluster 3 is still active at window 6, the arbiter cites cohesion Z-scores of 4.48
+  and 10.28, and window 6 has two SPLITs and no CREATE. The code also prints the nearest-cluster
+  line as `(similarity: …)` where the appendix shows `(sim: …)`.
+* **MONIC MERGE.** The paper describes MONIC as reading merges (two previous clusters matching
+  one new cluster) off the alignment. The code matches each newly fit cluster to its single most
+  similar previous cluster, so no new cluster can have two previous matches and the MERGE branch
+  never fires. An absorbed cluster has no match and is recorded as RETIRE instead. MONIC therefore
+  emits no MERGE decisions on any dataset (0 TP and 0 FP in `per_action_summary.csv`), so its
+  MERGE recall is 0 by construction.
+* **Smart-Triggers MERGE rule.** The paper says the rule needs "one side shrinking". The code
+  requires similarity above 0.92 that has risen over the last 3 windows, and the cluster to have
+  fewer members than its neighbour. It does not test whether the member count is falling.
+* **Vector MERGE strength.** The paper says the absorption strength ramps from 0.4 to 0.9 over
+  three windows. The code's ramp is about 0.567, 0.733 and then 0.9, and it stays at 0.9 after
+  that.
+* **News SPLIT share.** In the injected stream, sub-half B ramps up to the same per-window volume
+  as sub-half A, so the injected articles reach 50/50 at the ground-truth window
+  (`lifecycle/datasets/news_injection.py`). The paper's "~25% minority share" is the share the
+  parent cluster receives, because nearest-centroid assignment places part of sub-half B in other
+  clusters.
+* **Oracle smart-trigger search.** The paper says an exhaustive search confirms that no
+  threshold setting detects the News event. The script runs coordinate descent from the stock
+  thresholds with 2 random restarts (3 passes each), not an exhaustive grid.
+* **Robustness studies that call the LLM.** The paper says each robustness analysis reuses the
+  saved per-window decision logs. The oracle and same-feature studies run offline on the
+  prepared data and the main experiment's results, with no LLM calls. The label ablation and
+  signal parity are new LLM runs, and only their per-seed metrics ship here.
+* **Signal-parity effect size.** The paper says F1 is "unchanged to slightly lower on the
+  winning modes". The shipped values (`expected_results/robustness/signal_parity/summary.csv`) are
+  MOOC stats-only 0.348 → 0.304, YooChoose stats-only 0.336 → 0.296, MOOC combined 0.286 → 0.290
+  and YooChoose combined 0.176 → 0.124. The MOOC stats-only drop is larger than that mode's
+  main-table 95% CI (±0.028).
+* **Rounding.** A few values printed in the paper differ from `expected_results/` in the last
+  digit because of rounding: the YooChoose focal ΔF1 (paper 0.113, file 0.1125), the MOOC
+  LLM-combined restraint CI (±0.11 vs ±0.10), per-action F1 for MOOC semantics-only RETIRE (0.35
+  vs 0.345), News combined MERGE (0.49 vs 0.485), MOOC Smart-Triggers SPLIT (0.443 vs 0.4425) and
+  CREATE (0.210 vs 0.2105), News semantics-only with shuffled labels (0.091 vs 0.0905), and the
+  YooChoose held-out oracle (0.356 vs 0.3555).
 
 ## Citation
 
-If you use this code, please cite the accompanying paper, *LLM-Guided Cluster Lifecycle
-Management: Deciding When and How to Evolve Behavioral Clusters*. The preprint link and BibTeX
-entry will be added here when the paper is posted.
+If you use this code, please cite the paper,
+[arXiv:2611.17616](https://arxiv.org/abs/2611.17616):
+
+```bibtex
+@misc{kulkarni2026llmguided,
+  title         = {{LLM}-Guided Cluster Lifecycle Management: Deciding When and How to Evolve
+                   Behavioral Clusters},
+  author        = {Kulkarni, Himanshu and Krishnamurthy, Siddharth and Xin, Jianhong},
+  year          = {2026},
+  eprint        = {2611.17616},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2611.17616}
+}
+```
 
 ## Contributing
 

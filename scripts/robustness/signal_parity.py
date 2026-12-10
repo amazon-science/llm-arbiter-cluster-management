@@ -1,8 +1,9 @@
 """
 Robustness: signal parity (paper supplement, paragraph "Signal parity").
 
-`smart_triggers` uses a membership TREND (a shrinking cluster is a MERGE candidate; consecutive
-low membership is a RETIRE candidate). The arbiter's report shows only the CURRENT membership
+`smart_triggers` uses membership across windows (its MERGE rule picks the smaller of two
+converging clusters; its RETIRE rule waits for consecutive low-membership windows). The arbiter's
+report shows only the CURRENT membership
 ("- Members this window: N"), so the LLM never sees membership over recent windows. This study
 removes that asymmetry: it adds one line per active cluster with the raw per-window member counts
 over the last 5 windows, immediately after the "- Members this window" line:

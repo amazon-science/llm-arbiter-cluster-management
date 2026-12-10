@@ -14,12 +14,13 @@ similarity, which is the standard substitute for streaming/disjoint data. Cluste
 propagated across windows (persistent ids seeded from the initial model) so the transitions can be
 scored against the injected ground truth, which references initial cluster ids.
 
-Transition rules (from the bipartite centroid match between previous persistent clusters P and the
-newly-fit clusters N, with a match floor τ):
+Transition rules (each newly-fit cluster N is matched to its single most similar previous
+persistent cluster P, if that cosine similarity is at least the match floor τ):
   - one P → one N              : survival        (NO_ACTION; carry the id)
   - one P → two+ N (both > τ)  : SPLIT P         (one child keeps P's id, others get new ids)
-  - two+ P → one N             : MERGE           (the first P in matching order survives; the
-                                                   others are absorbed and get a MERGE record)
+  - two+ P → one N             : MERGE           (NEVER fires in this implementation: each N has
+                                                   at most one matched P, so an absorbed P has no
+                                                   match and is recorded as RETIRE instead)
   - N with no P match > τ      : CREATE          (emergence; new id)
   - P with no N match > τ      : RETIRE          (disappearance)
 
@@ -161,6 +162,9 @@ def run(sessions: pd.DataFrame, features: np.ndarray, kmeans_model,
                 ))
 
         # MERGE: ≥2 previous clusters whose best match is the SAME new cluster (absorption).
+        # Unreachable as written: matching is per new cluster, so each j appears under one pid
+        # only and `pids` below never has 2 entries. Kept unchanged because it is the code that
+        # produced the paper's MONIC numbers (see README, "Known differences").
         new_to_prev: dict[int, list[int]] = {}
         for pid, js in prev_to_new.items():
             if len(js) == 1:  # only 1-to-1 candidates can be a many-to-one merge target

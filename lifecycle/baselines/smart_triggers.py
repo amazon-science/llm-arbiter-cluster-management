@@ -14,7 +14,8 @@ ablation role, if wanted, needs a rebuilt no-LLM baseline matching the current a
 Rules (hand-tuned):
 - SPLIT: Z >= 2.0 AND worsening 3-window trend (the k=2 split ratio is NOT part of this rule;
   it is checked only by the execution guard below)
-- MERGE: live centroid similarity > 0.92 AND one cluster shrinking (member_count declining)
+- MERGE: live centroid similarity > 0.92 AND that similarity rising over the last 3 windows AND
+  this cluster has fewer members than its neighbour (a size comparison, not a membership trend)
 - RETIRE: member_count < 5 for 2+ consecutive windows AND no high-similarity sibling (< 0.88)
 - CREATE: orphan % > 8% AND orphan cohesion ratio < 1.5
 Pre-filter: Z > 1.8 + 2-window worsening trend, OR membership < 5, OR neighbor similarity > 0.88.

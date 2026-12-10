@@ -108,7 +108,10 @@ python scripts/load_paper_decision_logs.py --dataset all
 
 Check: the last line is `installed and verified 135 of 135 paper decision logs`. Any other line
 means a log did not re-score to the paper's metrics against your ground truth. Stop and report it.
-With these logs, every row in step 7 SHOULD be `EXACT`.
+With these logs, every row in step 7 SHOULD be `EXACT`. One exception is allowed: with some SciPy
+versions the significance table shows `DIFFERS` because of its five non-focal p-values (see the
+README, "Known differences and caveats"). In that case check that the three focal rows
+(`flag_focal_pair` True) match, and report the rest as the known SciPy difference.
 
 Otherwise, ask the operator for (a) approval for about 1,350 Claude Opus 4.8 calls, and (b) which
 backend to use:
