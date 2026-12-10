@@ -1,0 +1,16 @@
+{
+  "_comment": "MD5 of the raw files the paper's results were produced from, relative to <DATA_ROOT>/raw/<dataset>/.",
+  "files": {
+    "mooc": {
+      "act-mooc/mooc_actions.tsv": "7b50029cf6c6339c64fd1bbab8c57dd7",
+      "act-mooc/mooc_action_features.tsv": "a3bec8b3719cd62dc0824b8fe74ad8cc",
+      "act-mooc/mooc_action_labels.tsv": "ad6d74592cf8dde412d52a87eefdc243"
+    },
+    "yoochoose": {
+      "yoochoose-clicks.dat": "623769438592d778b45ba7631d2b1e1d"
+    },
+    "news": {
+      "News_Category_Dataset_v3.json": "bcd4791916daeac3fa5dc76786dd8bd5"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Python 3.12. Pinned to the versions that reproduced the paper's deterministic results exactly
+# (see README "Verification"). Newer versions will very likely work; if a deterministic baseline
+# stops matching the paper, fall back to these pins first.
+numpy==1.26.4
+pandas==2.2.2
+pyarrow==16.1.0
+scikit-learn==1.5.1
+scipy==1.14.1
+joblib==1.4.2
+matplotlib==3.10.0
+sentence-transformers==5.1.1
+transformers==4.42.3
+torch==2.4.0            # CPU build is fine; embeddings are computed on CPU
+
+# LLM backends (install the one you use)
+boto3>=1.34             # Amazon Bedrock (paper configuration)
+anthropic>=0.40         # Anthropic API (optional alternative)
+
+# Data download helpers (optional)
+kagglehub>=0.2          # News-Category from Kaggle
+py7zr>=0.20             # extracting yoochoose-data.7z (or use the `7z` CLI)

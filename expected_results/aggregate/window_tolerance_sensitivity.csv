@@ -1,0 +1,10 @@
+dataset,tol,top_method,best_llm,best_llm_f1,best_baseline,best_baseline_f1,llm_minus_baseline
+MOOC,1,smart_triggers,llm_stats_only,0.192,smart_triggers,0.252,-0.06
+MOOC,2,llm_stats_only,llm_stats_only,0.348,smart_triggers,0.272,0.075
+MOOC,3,llm_stats_only,llm_stats_only,0.348,smart_triggers,0.272,0.075
+News,1,llm_combined,llm_combined,0.173,monic_refit,0.075,0.098
+News,2,llm_combined,llm_combined,0.228,monic_refit,0.116,0.111
+News,3,llm_combined,llm_combined,0.257,monic_refit,0.143,0.114
+YooChoose,1,llm_stats_only,llm_stats_only,0.259,smart_triggers,0.119,0.14
+YooChoose,2,llm_stats_only,llm_stats_only,0.336,smart_triggers,0.223,0.112
+YooChoose,3,llm_stats_only,llm_stats_only,0.336,smart_triggers,0.223,0.112
